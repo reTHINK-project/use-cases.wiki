@@ -19,8 +19,15 @@
 4. Disruptiveness (due to decentralized approach)
 5. Service Enabling
 
+# Scientific Approach
+1. What are new scientific approach and results
+2. How can we expand the scientific field with the use-cases given
+3. Is it a added-value for the research community
+
 Organizational
 1. In line EU requirements?
+
+
 
 
 
