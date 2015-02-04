@@ -5,6 +5,8 @@
 4. Expertise of partners on soft and or hardware
 5. Realistic prototype development
 6. Reusability of existing assets
+7. Compatible with existing communication services - no island solution
+8. WebRTC to Hyperty connector
 
 # Business Model: 
 1. "Best" economic scenario - "best" business model
