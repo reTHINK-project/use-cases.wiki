@@ -6,7 +6,7 @@
 5. Realistic prototype development
 6. Reusability of existing assets
 7. Compatible with existing communication services - no island solution
-8. WebRTC to Hyperty connector
+8. Extension of WebRTC to / with IoT 
 
 # Business Model: 
 1. "Best" economic scenario - "best" business model
