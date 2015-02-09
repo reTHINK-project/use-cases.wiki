@@ -4,10 +4,32 @@
 
 [H2M Conversation Use Cases](https://github.com/reTHINK-project/use-cases/labels/H2M%20Conversation%20UC)
 
-[Charging and Billing Use Cases](https://github.com/reTHINK-project/use-cases/labels/Charging%20and%20Billing)
+[Charging and Billing Use Cases](https://github.com/reTHINK-project/use-cases/labels/Charging%20and%20Billing) 
 
 [City Infrastructure Use Cases](https://github.com/reTHINK-project/use-cases/labels/City%20infrastructure)
 
 [Content Delivery Use Cases](https://github.com/reTHINK-project/use-cases/labels/Content%20Delivery)
 
 [Entity Presence Use Cases](https://github.com/reTHINK-project/use-cases/labels/Entity%20Presence)
+
+[Dynamic user groups based on context Use Cases](https://github.com/reTHINK-project/use-cases/labels/Dynamic%20user%20groups%20based%20on%20context)
+
+[Governance Device Connection Use Cases](https://github.com/reTHINK-project/use-cases/labels/Governance%20Device%20Connection%20Use%20Cases) -> Not clear: remove?
+
+[Device Management Use Cases](https://github.com/reTHINK-project/use-cases/labels/Device%20Management)
+
+[Human Context Use Cases](https://github.com/reTHINK-project/use-cases/labels/Human%20Context)
+
+[Network Connectivity Use Cases](https://github.com/reTHINK-project/use-cases/labels/Network%20Connectivity)
+
+[Recommendation Use Cases](https://github.com/reTHINK-project/use-cases/labels/Recommendation%20Connectivity)
+
+[Sensor and Human Interaction Use Cases](https://github.com/reTHINK-project/use-cases/labels/Sensor%20and%20Human%20Interaction) -> H2M use cases should replace this one
+
+[Traffic management Use Cases](https://github.com/reTHINK-project/use-cases/labels/Traffic%20Management) -> City Infrastructure use cases should replace this one?
+
+[Trusted Context Use Cases](https://github.com/reTHINK-project/use-cases/labels/Trusted%20Context) 
+
+[eHealth Use Cases](https://github.com/reTHINK-project/use-cases/labels/eHealth) 
+
+[non-dynamic user groups Use Cases](https://github.com/reTHINK-project/use-cases/labels/non-dynamic%20user%20groups) 
