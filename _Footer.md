@@ -24,4 +24,26 @@ Alice is a young girl who practices sport regularly. She uses sensors that monit
 Bob is a sixty-two year old man with cardiac diseases that needs a routine monitoring of certain vital signs provided by medical sensors. Some of them are wearables but he also needs measures from devices at home or at hospital. If Bob suffers an alert from one of the wearables sensors, an expert from monitoring center will contact him by phone to clarify his activity and his position. If Bob doesn’t answer the call, a geolocation message is sent from Bob’s mobile phone to the monitoring center to act according the assistance protocols.
 
 # WebRTC rendez-vous then call
-A web application is available to provide rendezvous, so that users may multimedia communications, after for example, having started a conversation with another media (e.g. send SMS containing the rendezvous URL).
+A web application is available to provide rendezvous, so that users may multimedia communications, after for example, having started a conversation with another media (e.g. send SMS containing the rendezvous URL)
+
+# HOTEL GUEST WEB APPLICATION 
+A web application for hotel is available for their guests, so they can choose amenities in advance and control with their guest-room phone/tablet lights, TV, blinds.
+In particular the use case will proceed as following: 
+•	Guest will book a room in the Hotel Booking portal. 
+•	After book his room, the guest is able to select the amenities available in his room.
+•	The user selects the amenities needed during his stay (razor, hair dryer, yoga mat, mineral water) and demands the highest speed Internet access prior the check in hour and expiring 4 hours after his check out time.
+•	Prior his arriving, he receives a code to access the hotel Wi-Fi and control his room.
+•	The guest arrives before the check in hour, but since he purchased the Wi-Fi access to be used before check-in he is allowed to use Internet.
+•	Once he is checked in the room, he is able to use the web application, in his smart phone/tablet, to control the lights, blinds and TV.
+•	The guest is already at the bed, but the lights at the entrance are on. He turns off all the lights and programs the TV alarm clock and the blinds to open at 6:00 am.
+•	At the check out the guest choose to include in the main bill the additional cost of Wi-Fi, but to pay the complimentary amenities in a second bill. 
+•	The guest is waiting for his taxi, but he is allowed to use the hotel Wi-Fi during 4 extra hours. He is not able to see the remote control functionality in the web application. 
+## Actors 
+•	Hotel guest
+•	Guest Web application
+•	Hotel room sensors & actuators: lights, TV, blinds
+•	Amenities administration system
+•	Wi-Fi administration system
+•	Charging System
+•	Hotel staff
+
