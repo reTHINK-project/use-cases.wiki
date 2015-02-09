@@ -22,10 +22,7 @@ The scenario involves the following Business Stakeholders:
 
 ##### [Contextual Enriched Communication for Smart City Governance](Enriched-Neighborhood-Communication-within-a-Smart-City)
 
-_End-user RT Communications with Context Data captured from sensors, Actuators control(?), content delivery and using identities from different Identity providers. Interoperability with other domains. Merge with [Mobile-government-scenario](Mobile-government-scenario)? 
-Extend to:
-* show how different levels of trust impact service consume
-* multiparty eg public informative sessions organised by city authorities with remote participation from citizens each using different Identity Providers_
+_End-user RT Communications with Context Data captured from sensors, Actuators control(?), content delivery and using identities from different Identity providers. Interoperability with other domains. Merge with [Mobile-government-scenario](Mobile-government-scenario)?. Extend to show how different levels of trust impact service consume and multiparty eg public informative sessions organised by city authorities with remote participation from citizens each using different Identity Providers_
 
 ##### [Contextual Enriched Communication in a Smart Enterprise/Hotel](HOTEL-GUEST-WEB-APPLICATION)
 
