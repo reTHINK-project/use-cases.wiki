@@ -10,4 +10,4 @@
 
 [Content Delivery Use Cases](https://github.com/reTHINK-project/use-cases/labels/Content%20Delivery)
 
-[Content Delivery Use Cases](https://github.com/reTHINK-project/use-cases/labels/Entity%20Presence)
+[Entity Presence Use Cases](https://github.com/reTHINK-project/use-cases/labels/Entity%20Presence)
