@@ -1,4 +1,4 @@
-[H2H Conversation Use Cases](https://github.com/reTHINK-project/use-cases/labelsH2H%20Conversation%20UC)
+[H2H Conversation Use Cases](https://github.com/reTHINK-project/use-cases/labels/H2H%20Conversation%20UC)
 
 [M2M Conversation Use Cases](https://github.com/reTHINK-project/use-cases/labels/M2M%20Conversation%20UC)
 
