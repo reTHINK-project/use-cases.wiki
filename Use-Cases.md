@@ -2,7 +2,7 @@
 
 [M2M Conversation Use Cases](https://github.com/reTHINK-project/use-cases/labels/M2M%20Conversation%20UC)
 
-[H2M Conversation Use Cases](https://github.com/reTHINK-project/use-cases/labels/H2M%20Conversation%20UC)
+[H2M Conversation Use Cases](https://github.com/reTHINK-project/use-cases/labels/H2M%20Communication%20UC)
 
 [Charging and Billing Use Cases](https://github.com/reTHINK-project/use-cases/labels/Charging%20and%20Billing) -> why are these use cases about Charging and Billing?
 
