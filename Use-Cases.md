@@ -8,13 +8,13 @@
 
 [City Infrastructure Use Cases](https://github.com/reTHINK-project/use-cases/labels/City%20infrastructure)
 
-[Content Delivery Use Cases](https://github.com/reTHINK-project/use-cases/labels/Content%20Delivery)
+[Content Delivery Use Cases](https://github.com/reTHINK-project/use-cases/labels/Content%20Delivery%20UC)
 
 [Entity Presence Use Cases](https://github.com/reTHINK-project/use-cases/labels/Entity%20Presence) -> merge with Human Context Use Cases
 
 [Dynamic user groups based on context Use Cases](https://github.com/reTHINK-project/use-cases/labels/Dynamic%20user%20groups%20based%20on%20context)
 
-[Governance Device Connection Use Cases](https://github.com/reTHINK-project/use-cases/labels/Governance%20Device%20Connection%20Use%20Cases) -> Not clear: remove?
+[Governance Device Connection Use Cases](https://github.com/reTHINK-project/use-cases/labels/Governance%20Device%20Connection) -> Not clear: remove?
 
 [Device Management Use Cases](https://github.com/reTHINK-project/use-cases/labels/Device%20Management)
 
@@ -22,7 +22,7 @@
 
 [Network Connectivity Use Cases](https://github.com/reTHINK-project/use-cases/labels/Network%20Connectivity)
 
-[Recommendation Use Cases](https://github.com/reTHINK-project/use-cases/labels/Recommendation%20Connectivity)
+[Recommendation Use Cases](https://github.com/reTHINK-project/use-cases/labels/Recommendation)
 
 [Sensor and Human Interaction Use Cases](https://github.com/reTHINK-project/use-cases/labels/Sensor%20and%20Human%20Interaction) -> H2M use cases should replace this one
 
