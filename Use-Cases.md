@@ -4,13 +4,13 @@
 
 [H2M Conversation Use Cases](https://github.com/reTHINK-project/use-cases/labels/H2M%20Conversation%20UC)
 
-[Charging and Billing Use Cases](https://github.com/reTHINK-project/use-cases/labels/Charging%20and%20Billing) 
+[Charging and Billing Use Cases](https://github.com/reTHINK-project/use-cases/labels/Charging%20and%20Billing) -> why are these use cases about Charging and Billing?
 
 [City Infrastructure Use Cases](https://github.com/reTHINK-project/use-cases/labels/City%20infrastructure)
 
 [Content Delivery Use Cases](https://github.com/reTHINK-project/use-cases/labels/Content%20Delivery)
 
-[Entity Presence Use Cases](https://github.com/reTHINK-project/use-cases/labels/Entity%20Presence)
+[Entity Presence Use Cases](https://github.com/reTHINK-project/use-cases/labels/Entity%20Presence) -> merge with Human Context Use Cases
 
 [Dynamic user groups based on context Use Cases](https://github.com/reTHINK-project/use-cases/labels/Dynamic%20user%20groups%20based%20on%20context)
 
