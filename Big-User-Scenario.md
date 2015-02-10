@@ -1,4 +1,4 @@
-#### [Aspects to be covered by big scenario to demonstrate reTHINK objectives and vision](Aspects-to-Be-addressed)
+#### [Topics to be covered by big scenario to demonstrate reTHINK objectives and vision](Aspects-to-Be-addressed)
 
 ### Setting the Scene
 
