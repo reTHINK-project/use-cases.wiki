@@ -4,13 +4,19 @@ The scenario involves the following Business Stakeholders:
 
 ##### [Smart City Council of Bersabon](Smart-City-of-Bersabon)
 ##### [Old Inn Smart Boutique Hotel](Old-Inn-Smart-Boutique-Hotel)
-##### _Another Smart City?_
+##### [FoodTalk Communication Service Provider](FoodTalk-Business-Communication-Service-Provider)
+##### [InnTalk Communication Service Provider](InnTalk-Business-Communication-Service-Provider)
+##### [IAM4Food Identity Provider](Iam4food-Business-Identity-Provider)
+##### [IAM4Inn Identity Provider](IAM4Inn-Business-Identity-Provider)
+##### [NetALL Network Provider](NetALL-Network-Provider)
+##### [NetCITY Network Provider](NetCITY-Network-Provider)
+##### [InnBro Business Broker](InnBro-Hospitality-Business-Broker)
+##### [FoodDealer Negotiation Service Provider](FoodDealer-Business-Negotiation-Service-Provider)
+##### [InnDealer Negotiation Service Provider](InnDealer-Business-Negotiation-Service-Provider)
+##### [FoodLaw Legal Services Provider](FoodLaw-Legal-Services-Provider)
+##### [InnLaw Legal Services Provider](InnLaw-Legal-Services-Provider)
 ##### (Young) Alice, Citizen of Bersabon
 ##### (Older) Bob, Citizen of Bersabon
-##### Communication Service Provider A
-##### Identity Service Provider B
-##### Network Service Provider C
-##### Business Broker D
 ##### SME / Individual Entrepreneur e.g. City Guide Expert service provider
 ##### eHealth Individual Entrepreneur expert
 ##### Legal Regional Authority covering all cities e.g. European Court of Justice
