@@ -5,9 +5,7 @@
 
 ##### [Contextual Enriched Communication in Smart Cities](Contextual-Enriched-Communication-in-Smart-Cities)
 
-##### <a href="Contextual-Enriched-Communication-in-Smart-Enterprises.md">Contextual Enriched Communication in Smart Enterprises</a>
-
-##### [Contextual Enriched Communication in Smart Enterprises](Contextual-Enriched-Communication-in-Smart-Enterprises.md) ***new***
+##### [Contextual Enriched Communication in Smart Enterprises](Contextual-Enriched-Communication-in-Smart-Enterprises) ***new***
 
 ##### [Collaborative Entrepreneurship in Smart Cities](Collaborative-entrepreneurship-in-Smart-Cities) ***new***
 
