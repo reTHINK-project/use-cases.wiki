@@ -1,0 +1,1 @@
+A Business Negotiation Service Provider that is specialized in managing business negotiation for the Hospitality Industry.
