@@ -1,1 +1,0 @@
-A Business Communication Service Provider that is specialized in handling conversations for the Food Industry.

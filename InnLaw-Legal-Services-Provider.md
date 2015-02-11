@@ -1,1 +1,0 @@
-A Legal Service Provider that is specialized in assisting the Hospitality Industry with Legal services.

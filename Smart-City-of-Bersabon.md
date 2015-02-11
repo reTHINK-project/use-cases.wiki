@@ -1,3 +1,0 @@
-
-City of Bersabon (description to be continued, e.g. concerning required technical elements like sensors)
-Bersabon is a typical European city situated at a medium size river and a population of 750 thousand citizens. The city is well known for its cultural institutions, parks or nightlife and is therefore not only attractive for its citizens but also for tourists. To enhance quality of life, the city council puts much effort in various future topics, like reduction of traffic pollution. In addition they launched a mobile city app called “Participate”, which provides local static and real time information, exchange possibilities between government authorities and citizens or between citizens themselves and enables citizen participation via a voting function. 
