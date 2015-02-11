@@ -4,6 +4,7 @@ _Merge the 2 user scenarios below. Extend and and adapt them in order to address
 * _Interoperability with other domains._
 * _Show how different levels of trust impact service consume_
 * _Show multiparty/group communication eg public informative sessions organised by city authorities with remote participation from citizens each using different Identity Providers_
+* _Global Services delivery with dynamic service provisioning_
 
 ### Alice in Bersabon
 
@@ -39,3 +40,34 @@ She quickly checked her schedule and selected a) since she was going on vacation
 Arriving at the agency she wants to tell her boss Peter about it, but he’s not in town today. Therefore she shares the context with him and writes him a message him about the building and her idea concerning the entrance hall. Although Peter is using “Participate” as well, he did not receive the vote, since he is not in town.    
 
 She smiles as she receives an incoming call from Peter within Participate. Peter is quite enthusiastic about her idea and asks for additional information, but Lisa could not help  him. Therefore Peter tells her, that he will ask his questions within the “city group”, which interconnects business and city authorities in a closed group. Since he finds Lisa’s idea interesting he posts a question concerning the building and the final building completion date.   
+
+### Frank visits Bersabon
+
+_adapt to let Frank use his "participate" like app that is provided from his home smart city but that is able to be used in other cities like Bersabon_
+
+Frank arrived in Bersabon on Friday morning. In the terminal building of the airport he sees an advertisement of the city app “Participate” and a QR code next to it. He downloads the app and reads through the welcome page and enters a Nickname. In the next step he is asked some questions about himself, his preferences and the Hotel he is staying in to enhance his stay. Perfect! The hotel his envisaged on a map and he can ask for the best route. The application provides him with the quickest public transportation route and best ticket options. Sitting in the underground he looks through some recommendations provided via the application, based on his preferences. He reads about a pub crawl tonight. After he read some comments from other participants he decides to participate since he has no appointment for tonight. After the Hotel check in, he starts his site seeing tour. He searches for the location of the film museum and receives additionally the information, that there is long waiting queue currently. A blinking button saying “Guided Tour in Esperanto” catches his eyeball. He presses the button and a smile runs over his face. Since he has provided his mother tongue during the welcome process he is informed that already 7 other group members from his country have joined the group. The information on the page tells him, that in case more than 7 people request for a conducted tour in Esperanto there will be a tour in 3 hours. He quickly checks in for the group and is informed that for reservation and payment purposes he needs to provide his name and the hotel where he stays for verification purposes. Once the hotel content management system approves his name his group reservation is confirmed. At the museum he quickly finds his group on the map. The tour is perfect and he tells his new party about the pub crawl and gets some other ideas for the next day from them. 
+
+### HOTEL GUEST WEB APPLICATION
+
+A web application for hotel is available for their guests, so they can choose amenities in advance and control with their guest-room phone/tablet lights, TV, blinds.
+
+In particular the use case will proceed as following: 
+* Guest will book a room in the Hotel Booking portal. 
+* After book his room, the guest is able to select the amenities available in his room.
+* The user selects the amenities needed during his stay (razor, hair dryer, yoga mat, mineral water) and demands the highest speed Internet access prior the check in hour and expiring 4 hours after his check out time.
+* Prior his arriving, he receives a code to access the hotel Wi-Fi and control his room.
+* The guest arrives before the check in hour, but since he purchased the Wi-Fi access to be used before check-in he is allowed to use Internet.
+* Once he is checked in the room, he is able to use the web application, in his smart phone/tablet, to control the lights, blinds and TV.
+* The guest is already at the bed, but the lights at the entrance are on. He turns off all the lights and programs the TV alarm clock and the blinds to open at 6:00 am.
+* At the check out the guest choose to include in the main bill the additional cost of Wi-Fi, but to pay the complimentary amenities in a second bill. 
+* The guest is waiting for his taxi, but he is allowed to use the hotel Wi-Fi during 4 extra hours. He is not able to see the remote control functionality in the web application. 
+
+#### Actors 
+
+* Hotel guest
+* Guest Web application
+* Hotel room sensors & actuators: lights, TV, blinds
+* Amenities administration system
+* Wi-Fi administration system
+* Charging System
+* Hotel staff
