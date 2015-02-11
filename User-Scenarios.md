@@ -1,4 +1,3 @@
-#### [Topics to be covered by User Scenarios and Use Cases to demonstrate reTHINK objectives and vision](Topics-to-Be-Addressed-in-User-Scenarios)
 
 ### [Setting the Scene](Setting-the-Scene)
 
