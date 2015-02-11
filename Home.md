@@ -1,3 +1,5 @@
 Welcome to the use-cases wiki!
 
-[Big User Scenario](User-Scenario)
+[User Scenarios](User-Scenarios)
+
+[Use Cases](Use-Cases)
