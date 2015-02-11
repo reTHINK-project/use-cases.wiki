@@ -1,0 +1,1 @@
+A Regional Network Service Provider managed featuring basic Dynamic QoS Provisioning and additional Network Services including a full set of Gateways and Media Servers to support basic Conversations for all existing legacy networks including GSM, PSTN, IMS, etc.
