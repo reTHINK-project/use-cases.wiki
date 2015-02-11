@@ -1,1 +1,1 @@
-A Business Identity Provider that is specialized in handling _Personas_ for the Food Suppliers(?) Industry.
+A Business Identity Provider that is specialized in handling _Personas_ for the Food Industry.
