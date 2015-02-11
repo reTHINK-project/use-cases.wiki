@@ -34,4 +34,4 @@
 
 [non-dynamic user groups Use Cases](https://github.com/reTHINK-project/use-cases/labels/non-dynamic%20user%20groups) 
 
-https://github.com/reTHINK-project/use-cases/wiki/Smart-discovery
+[smart discovery](https://github.com/reTHINK-project/use-cases/wiki/Smart-discovery)
