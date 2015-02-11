@@ -1,6 +1,6 @@
   
-_Merge the user scenarios below. Extend and and adapt them in order to address:_
-* _End-user RT Communications with Context Data captured from sensors, Actuators control(?), content delivery and using identities from different Identity providers._
+_Merge the user scenarios below. Try to use the same character. Extend and adapt them in order to address:_
+* _End-user RT Communications with Context Data captured from sensors, Actuators control(?), content delivery and using identities / personas from different Identity providers._
 * _Interoperability with other domains._
 * _Show how different levels of trust impact service consume_
 * _Show multiparty/group communication eg public informative sessions organised by city authorities with remote participation from citizens each using different Identity Providers_
@@ -71,3 +71,9 @@ In particular the use case will proceed as following:
 * Wi-Fi administration system
 * Charging System
 * Hotel staff
+
+### Enriched Activity Communication within an e health Service
+
+* Alice is a young girl who practices sport regularly. She uses sensors that monitor her vital signs (pulse, oxygen capacity, etc) and mobile applications that monitor her training sessions and competition events (speed, timing, distance, geolocation, cumulative altitude, calories, etc). All this information is sent to the monitoring center in real time where it is processed to offer recommendations and warnings if required. Alice can complete this information with her feelings after the session or even she can make a video call with one of the experts.
+
+* Bob is a sixty-two year old man with cardiac diseases that needs a routine monitoring of certain vital signs provided by medical sensors. Some of them are wearables but he also needs measures from devices at home or at hospital. If Bob suffers an alert from one of the wearables sensors, an expert from monitoring center will contact him by phone to clarify his activity and his position. If Bob doesn’t answer the call, a geolocation message is sent from Bob’s mobile phone to the monitoring center to act according the assistance protocols.
