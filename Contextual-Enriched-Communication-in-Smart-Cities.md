@@ -1,5 +1,5 @@
   
-_Merge the 2 user scenarios below. Extend and and adapt them in order to address:_
+_Merge the user scenarios below. Extend and and adapt them in order to address:_
 * _End-user RT Communications with Context Data captured from sensors, Actuators control(?), content delivery and using identities from different Identity providers._
 * _Interoperability with other domains._
 * _Show how different levels of trust impact service consume_
