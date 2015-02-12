@@ -6,7 +6,7 @@ _Merge the user scenarios below. Try to use the same character. Extend and adapt
 * _Show multiparty/group communication eg public informative sessions organised by city authorities with remote participation from citizens each using different Identity Providers_
 * _Global Services delivery with dynamic service provisioning_
 
-### Living in a Smart City
+### Daily Live in a Smart City
 
 Going through her daily life, Alice is collecting data on her smartphone, locally storing locations she frequently visits, sensors she retrieves information from, and news websites about the latest movies with her favorite actor.
 
