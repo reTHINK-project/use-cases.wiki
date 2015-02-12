@@ -1,4 +1,21 @@
-**Actors and Roles**<br/>
+##### Scenarios
+-----
+[Topics to be covered](Topics-to-Be-Addressed-in-User-Scenarios)<br/>
+[Selection Criteria](Scenario---Use-Cases-Selection-Criteria)
+###### User Scenarios
+-----
+[Contextual Enriched Communication in Smart Cities](Contextual-Enriched-Communication-in-Smart-Cities)<br/>
+> [Daily Life](Contextual-Enriched-Communication-in-Smart-Cities#daily-life-in-a-smart-city)<br/>
+> [Collaborative Governance](Contextual-Enriched-Communication-in-Smart-Cities#Collaborative-Governance)<br/>
+> [Health](Contextual-Enriched-Communication-in-Smart-Cities#Enriched-Activity-Communication-within-an-e-health-Service)<br/>
+> [Tourism](Contextual-Enriched-Communication-in-Smart-Cities#Tourism-in-a-Smart-City)<br/>
+>** [Guest in a Smart Hotel](Contextual-Enriched-Communication-in-Smart-Cities#THOTEL-GUEST-WEB-APPLICATION)<br/>
+
+[Contextual Enriched Communication in Smart Enterprises](Contextual-Enriched-Communication-in-Smart-Enterprises)<br/>
+[Collaborative Entrepreneurship in Smart Cities](Collaborative-entrepreneurship-in-Smart-Cities)<br/>
+[Dynamic Legal Policies Enforcement](Dynamic-Legal-Policies-Enforcement)<br/>
+###### Actors and Roles
+-----
 [Smart City Council of Bersabon](Smart-City-of-Bersabon)<br/>
 [Old Inn Smart Boutique Hotel](Old-Inn-Smart-Boutique-Hotel)<br/>
 [FoodTalk Communication Service Provider](FoodTalk-Business-Communication-Service-Provider)<br/>
@@ -12,8 +29,6 @@
 [InnDealer Negotiation Service Provider](InnDealer-Business-Negotiation-Service-Provider)<br/>
 [FoodLaw Legal Services Provider](FoodLaw-Legal-Services-Provider)<br/>
 [InnLaw Legal Services Provider](InnLaw-Legal-Services-Provider)<br/>
-**User Scenarios**<br/>
-[Contextual Enriched Communication in Smart Cities](Contextual-Enriched-Communication-in-Smart-Cities)<br/>
-[Contextual Enriched Communication in Smart Enterprises](Contextual-Enriched-Communication-in-Smart-Enterprises) <br/>***new***<br/>
-[Collaborative Entrepreneurship in Smart Cities](Collaborative-entrepreneurship-in-Smart-Cities) ***new***<br/>
-[Dynamic Legal Policies Enforcement](Dynamic-Legal-Policies-Enforcement) ***new***<br/>
+###### Use Cases
+-----
+[Use Cases](use-cases)
