@@ -6,7 +6,7 @@ _Merge the user scenarios below. Try to use the same character. Extend and adapt
 * _Show multiparty/group communication eg public informative sessions organised by city authorities with remote participation from citizens each using different Identity Providers_
 * _Global Services delivery with dynamic service provisioning_
 
-### Alice in Bersabon
+### Living in a Smart City
 
 Going through her daily life, Alice is collecting data on her smartphone, locally storing locations she frequently visits, sensors she retrieves information from, and news websites about the latest movies with her favorite actor.
 
@@ -22,7 +22,7 @@ For a new job, Alice has to move to a new city. Her smartphone allows her to que
 
 After moving to the new city, Alice receives mailed wedding invitations at her new address – her friends can use their smartphone to always retrieve her current address and contact information.
 
-### Lisa and Peter in Bersabon
+### Collaborative Governance
 
 It is Friday and we follow 29 year old Lisa, Peter a 45 year old head of an event agency.
 
@@ -41,13 +41,13 @@ Arriving at the agency she wants to tell her boss Peter about it, but he’s not
 
 She smiles as she receives an incoming call from Peter within Participate. Peter is quite enthusiastic about her idea and asks for additional information, but Lisa could not help  him. Therefore Peter tells her, that he will ask his questions within the “city group”, which interconnects business and city authorities in a closed group. Since he finds Lisa’s idea interesting he posts a question concerning the building and the final building completion date.   
 
-### Frank visits Bersabon
+### Tourism in a Smart City
 
 _adapt to let Frank use his "participate" like app that is provided from his home smart city but that is able to be used in other cities like Bersabon_
 
 Frank arrived in Bersabon on Friday morning. In the terminal building of the airport he sees an advertisement of the city app “Participate” and a QR code next to it. He downloads the app and reads through the welcome page and enters a Nickname. In the next step he is asked some questions about himself, his preferences and the Hotel he is staying in to enhance his stay. Perfect! The hotel his envisaged on a map and he can ask for the best route. The application provides him with the quickest public transportation route and best ticket options. Sitting in the underground he looks through some recommendations provided via the application, based on his preferences. He reads about a pub crawl tonight. After he read some comments from other participants he decides to participate since he has no appointment for tonight. After the Hotel check in, he starts his site seeing tour. He searches for the location of the film museum and receives additionally the information, that there is long waiting queue currently. A blinking button saying “Guided Tour in Esperanto” catches his eyeball. He presses the button and a smile runs over his face. Since he has provided his mother tongue during the welcome process he is informed that already 7 other group members from his country have joined the group. The information on the page tells him, that in case more than 7 people request for a conducted tour in Esperanto there will be a tour in 3 hours. He quickly checks in for the group and is informed that for reservation and payment purposes he needs to provide his name and the hotel where he stays for verification purposes. Once the hotel content management system approves his name his group reservation is confirmed. At the museum he quickly finds his group on the map. The tour is perfect and he tells his new party about the pub crawl and gets some other ideas for the next day from them. 
 
-### HOTEL GUEST WEB APPLICATION
+#### HOTEL GUEST WEB APPLICATION
 
 A web application for hotel is available for their guests, so they can choose amenities in advance and control with their guest-room phone/tablet lights, TV, blinds.
 
@@ -62,7 +62,7 @@ In particular the use case will proceed as following:
 * At the check out the guest choose to include in the main bill the additional cost of Wi-Fi, but to pay the complimentary amenities in a second bill. 
 * The guest is waiting for his taxi, but he is allowed to use the hotel Wi-Fi during 4 extra hours. He is not able to see the remote control functionality in the web application. 
 
-#### Actors 
+##### Actors 
 
 * Hotel guest
 * Guest Web application
