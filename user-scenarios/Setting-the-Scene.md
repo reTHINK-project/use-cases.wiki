@@ -1,5 +1,15 @@
 _`The scenario should be demonstrable in WP6. Each trial site can simulate one or more service provider domains,  eg 1 or 2 Smart Cities, Communication Service Providers, Network Service Providers, Identity Providers, App Providers, Legal regulators. The scenario should show the impact of reTHINK concepts will have in the economic sphere and in society in general, especially in the European community. For example, a more vibrant and powered startup/ entrepreneurs based economy with lower barrier for the entrance of new service providers, seamless interoperability and identity agnostic service delivery enabling global market reach for any service provider, dynamic business ecosystems that can include small SMEs. Improved balance between security and privacy to face eg terrorism`_
 
+# City of Bersabon 
+**(description to be continued, e.g. concerning required technical elements like sensors)** 
+**Please all team members place your ideas and enrich the Smart City Scenary**
+Bersabon is a typical European city situated at a medium size river and a population of 750 thousand citizens. The city is well known for its cultural institutions, parks or nightlife and is therefore not only attractive for its citizens but also for tourists. To enhance quality of life, the city council puts much effort in various future topics, like reduction of traffic pollution. In addition they launched a mobile city app called “Participate”, which provides local static and real time information, exchange possibilities between government authorities and citizens or between citizens themselves and enables citizen participation via a voting function. 
+
+
+
+------------------------------------------------------------------------------------------------
+The following section provides stakeholders
+------------------------------------------------------------------------------------------------
 The scenario involves the following Business Stakeholders:
 
 ##### [Smart City Council of Bersabon](Smart-City-of-Bersabon)
