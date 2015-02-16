@@ -3,7 +3,7 @@
 1. Addresses topics identified in [[Topics-to-Be-Addressed-in-User-Scenarios]]
 2. Demonstrates Hyperty Concepts
 2. Deals with trust and privacy issues
-1. Scenario development (WP5) and trial (WP six) (WP) is  feasible
+1. Scenario development (WP5) and trial (WP6) is  feasible
 1. easily extensible scenario
 1. Expertise of partners on soft and or hardware
 1. Reusability of existing assets
