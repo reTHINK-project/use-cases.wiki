@@ -16,12 +16,12 @@
 2. Attractiveness for 3rd parties _(PTIN)_
 
 # Service perspective: 
-1. Innovative / Original _(PTIN)_
+1. Innovative / Original _(PTIN)_(TUB)_
 2. hybrid user scenarios, e.g. H2M2H or M2H2H2M … _(PTIN)_(DT)_
 2. Quick adaptation on other use cases
 3. New / superior service experience_(DT)_ 
-4. Disruptiveness (due to decentralized approach) _(PTIN)_
-5. Service Enabling_(DT)_
+4. Disruptiveness (due to decentralized approach) _(PTIN)_(TUB)_
+5. Service Enabling_(DT)_(TUB)_
 
 # Scientific Approach
 1. What are new scientific approach and results_(TUB)_
