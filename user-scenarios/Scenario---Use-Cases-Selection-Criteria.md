@@ -24,9 +24,9 @@
 5. Service Enabling_(DT)_
 
 # Scientific Approach
-1. What are new scientific approach and results
-2. How can we expand the scientific field with the use-cases given_(DT)
-3. Is it a added-value for the research community
+1. What are new scientific approach and results_(TUB)_
+2. How can we expand the scientific field with the use-cases given_(DT)_(TUB)_
+3. Is it a added-value for the research community_(TUB)_
 
 Organizational
 1. In line EU requirements?
