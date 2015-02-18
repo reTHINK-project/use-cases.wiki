@@ -28,4 +28,4 @@
 [FoodLaw Legal Services Provider](FoodLaw-Legal-Services-Provider)<br/>
 [InnLaw Legal Services Provider](InnLaw-Legal-Services-Provider)<br/>
 ###### Use Cases
-[Use Cases](use-cases)
+[[Use Case Categories]]
