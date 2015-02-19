@@ -18,9 +18,9 @@ On her way back home, she sees a note on the highest tree of her neighborhood. O
 
 At night, Alice is invited to a party. Arriving there, her friend writes her that he cannot make it. Alice does not know anybody else at the party. She queries her service provider for a list of nearby users and retrieves publicly available information from those users to make it easier to strike up a conversation.
 
-For a new job, Alice has to move to a new city. Her smartphone allows her to query her friends in her address book for recommendations of new friends – people she might know or she has mutual friends with.
+Bob has moved to Bersabon and wants to meet new friends with similar hobbies and interests in his new neighborhood. He is registered as user of communication service “TalkNow”. Once he moved to Bersabon, he received an information by "Talk Now" that he could get in contact with people in Bersabon easily allowing a service called "Participate" to collaborate with "Talk now". Bob is happy, since suddenly he has the opportunity to start a contact request about who in his neighborhood is interested to meet Sunday in the park for playing football. Bob’s contact request will be showed at a pin board (within Participate) of every neighbor of Bob, who has specified “football” as a hobby in their profile. Bob’s contact request will be posted not only on the pin board of those neighbors, who are using the same communication service as Bob, but at the pin board of all neighbors,  whose communication services provide an interface to “Participate”. All neighbors of Bob, who retrieve Bob’s contact request in their pin board, are free to answer it. Bob has the possibility to create a group and add all interested neighbors to his group. Bob as well as all other members of the group are able to start a group audio or video call or a group chat with all other members of the group with a single click. 
 
-After moving to the new city, Alice receives mailed wedding invitations at her new address – her friends can use their smartphone to always retrieve her current address and contact information.
+
 
 ### Collaborative Governance
 
