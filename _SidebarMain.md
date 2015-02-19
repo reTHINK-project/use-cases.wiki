@@ -27,6 +27,7 @@
 [InnDealer Negotiation Service Provider](InnDealer-Business-Negotiation-Service-Provider)<br/>
 [FoodLaw Legal Services Provider](FoodLaw-Legal-Services-Provider)<br/>
 [InnLaw Legal Services Provider](InnLaw-Legal-Services-Provider)<br/>
+[Person](Person)<br/>
 [Communication service provider](Communication service provider)<br/>
 ###### Use Cases
 [[Use Case Categories]]
