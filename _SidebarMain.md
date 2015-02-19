@@ -29,5 +29,7 @@
 [InnLaw Legal Services Provider](InnLaw-Legal-Services-Provider)<br/>
 [Person](Person)<br/>
 [Communication service provider](Communication service provider)<br/>
+[Interconnectivity provider](Interconnectivity provider)<br/>
+
 ###### Use Cases
 [[Use Case Categories]]
