@@ -4,7 +4,9 @@
 * Is able to search identities based on given context information like location, interests, hobbies, etc.
 
 ## Role intention
-Provides a directory of users of different communication providers. Provides a trusted identity management. Provides also a profile about characteristics like location, interests, hobbies, etc. The connectivity provider has to be a trusted service provider like e.g. a Telco.
+Provides a directory of users of different communication providers and knows how to connect with their communication services.
+Provides a trusted identity management. 
+The connectivity provider has to be a trusted service provider like e.g. a Telco.
 
 ## Benefit
 * Overcomes the domination of established communications providers.
