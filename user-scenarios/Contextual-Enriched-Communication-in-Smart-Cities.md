@@ -43,6 +43,13 @@ Arriving at the agency she wants to tell her boss Peter about it, but he’s not
 
 She smiles as she receives an incoming call from Peter within Participate. Peter is quite enthusiastic about her idea and asks for additional information, but Lisa could not help  him. Therefore Peter tells her, that he will ask his questions within the “city group”, which interconnects business and city authorities in a closed group. Since he finds Lisa’s idea interesting he posts a question concerning the building and the final building completion date.   
 
+#### Anonymous Collaborative Governance
+
+The city administration of Bersabon is planning to rebuild an old, historic building that has been mostly destroyed by an earthquake. As the project would be very cost intensive, the city administration wants to allow the people of Bersabon to discuss the matter. In order to preserve privacy, everyone should be able to join the discussion anonymously. People of Bersabon send messages, which are then published anonymously, and people can argue about benefits and drawbacks of the project without getting to know each other's identity. Anyhow, in case a participant publishes illegal of offending material, the city administration of Bersabon is able to trace the material back to it's author.
+
+*Derived Use Cases*
+#63
+
 ### Tourism in a Smart City
 
 _adapt to let Frank use his "participate" like app that is provided from his home smart city but that is able to be used in other cities like Bersabon_
