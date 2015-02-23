@@ -34,4 +34,6 @@
 
 [non-dynamic user groups Use Cases](https://github.com/reTHINK-project/use-cases/labels/non-dynamic%20user%20groups) 
 
+[Identity Management](https://github.com/reTHINK-project/use-cases/labels/Identity%20Management) 
+
 [smart discovery](https://github.com/reTHINK-project/use-cases/wiki/Smart-discovery)
