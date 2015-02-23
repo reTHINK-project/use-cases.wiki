@@ -31,7 +31,8 @@ The scenario involves the following Business Stakeholders:
 ##### eHealth Individual Entrepreneur expert
 ##### Legal Regional Authority covering all cities e.g. European Court of Justice
 ##### Digital Service Delivery Regulator ruling eg digital service portability
-##### Lisa 29 year old Lisa, works at the same event agency of Peter
+##### Lisa 29 year old Lisa, works at Bersabon Events a local event agency 
+##### Peter 45, leads Bersabon Events
 ##### Frank aged 23, student tourist 
 ##### Mary 36 and her family, 2 Kids 
 
