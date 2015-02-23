@@ -33,3 +33,6 @@
 
 ###### Use Cases
 [[Use Case Categories]]
+
+###### Business Roles
+[Business Roles](../../blob/master/docs/D1.1/business-models/business-roles.md)
