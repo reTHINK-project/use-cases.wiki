@@ -9,4 +9,4 @@ Currently there is no way for new and smaller communication providers to prevail
 The key for the establishment of new contacts is not any more the membership to a certain communication app (with the majority of users) but the correspondence of contextual characteristics like location, interests etc..This helps to overcome the domination of established communications providers on the market.
 
 ## Referenced Scenario
-[Neighbourhood Scenario](https://github.com/reTHINK-project/use-cases/wiki/Contextual-Enriched-Communication-in-Smart-Cities#neighbourhood-scenario)
+[Daily Life](https://github.com/reTHINK-project/use-cases/wiki/Contextual-Enriched-Communication-in-Smart-Cities#daily-life-in-a-smart-city#Daily Life
