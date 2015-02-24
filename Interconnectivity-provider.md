@@ -14,4 +14,4 @@ The connectivity provider has to be a trusted service provider like e.g. a Telco
 * Establish a new communication based on contextual information.
 
 ## Referenced Scenario
-[Neighbourhood Scenario](https://github.com/reTHINK-project/use-cases/wiki/Contextual-Enriched-Communication-in-Smart-Cities#neighbourhood-scenario)
+[Daily Life](https://github.com/reTHINK-project/use-cases/wiki/Contextual-Enriched-Communication-in-Smart-Cities#daily-life-in-a-smart-city#Daily Life)
