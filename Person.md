@@ -11,4 +11,4 @@ Persons using different communication services don’t have to install the app o
 Makes it possible to get in contact with other people. The key for the establishment of new contacts is not any more the membership to a certain communication app (with the majority of users) but the correspondence of contextual characteristics like location, interests etc.
 
 ## Referenced Scenario
-[Neighbourhood Scenario](https://github.com/reTHINK-project/use-cases/wiki/Contextual-Enriched-Communication-in-Smart-Cities#neighbourhood-scenario)
+[Daily Life](https://github.com/reTHINK-project/use-cases/wiki/Contextual-Enriched-Communication-in-Smart-Cities#daily-life-in-a-smart-city#Daily Life)
