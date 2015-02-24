@@ -21,7 +21,7 @@
 2. hybrid user scenarios, e.g. H2M2H or M2H2H2M … _(PTIN)(DT)(Orange)_
 2. Quick adaptation on other use cases _(?)(FOKUS)_
 3. New / superior service experience _(DT)(QUOB)(FOKUS)_ 
-4. Disruptiveness (due to decentralized approach) _(PTIN)(TUB)(QUOB)_
+4. Disruptiveness (due to decentralized approach) _(PTIN)(TUB)(QUOB)(Orange)_
 5. Service Enabling _(DT)(TUB)_
 
 # Scientific Approach
