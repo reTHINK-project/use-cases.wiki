@@ -12,9 +12,9 @@
 1. Reusable in several scenarios (common use cases) _(FOKUS)_
 
 # Business Model: 
-1. Show the impact of reTHINK concepts will have in the economic sphere and in society in general _(PTIN)(DT)(QUOB)(FOKUS)_
+1. Show the impact of reTHINK concepts will have in the economic sphere and in society in general _(PTIN)(DT)(QUOB)(FOKUS)(Orange)_
 1. "Best" economic scenario - "best" sustainable business model _(DT)(QUOB)_
-2. Attractiveness for 3rd parties _(PTIN)(FOKUS)_
+2. Attractiveness for 3rd parties _(PTIN)(FOKUS)(Orange)_
 
 # Service perspective: 
 1. Innovative / Original _(PTIN)(TUB)(QUOB)(FOKUS)_
