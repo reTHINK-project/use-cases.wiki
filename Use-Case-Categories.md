@@ -37,3 +37,5 @@
 [Identity Management](https://github.com/reTHINK-project/use-cases/labels/Identity%20Management) 
 
 [smart discovery](https://github.com/reTHINK-project/use-cases/wiki/Smart-discovery)
+
+[Online Social Network](https://github.com/reTHINK-project/use-cases/labels/Online%20Social%20Network%20functionality)
