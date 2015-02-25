@@ -10,12 +10,12 @@ Business Model: Please select either No 2 or 3 (DT Pref No2)
 
 1. Topics identified in [[Topics-to-Be-Addressed-in-User-Scenarios]] are addressed _(PTIN)_
 2. Demonstrates Hyperty Concepts _(PTIN)(DT)_
-2. ** Deals with trust and privacy issues _(DT)(TUB)(Orange)_**
+2. **Deals with trust and privacy issues _(DT)(TUB)(Orange)_**
 1. **Scenario development (WP5) and trial (WP6) is  feasible _(QUOB)(FOKUS)(Orange)_**
 1. easily extensible scenario
 1. Expertise of partners on soft and or hardware _(QUOB)(FOKUS)_
 1. Reusability of existing assets _(TUB)_
-** 1. Interoperability between different Service Provider domains - no island solution _(PTIN)(DT)(TUB)(Orange)_**
+1. **Interoperability between different Service Provider domains - no island solution _(PTIN)(DT)(TUB)(Orange)_**
 1. Extension of WebRTC to / with IoT _(QUOB)_ 
 1. Reusable in several scenarios (common use cases) _(FOKUS)_
 
