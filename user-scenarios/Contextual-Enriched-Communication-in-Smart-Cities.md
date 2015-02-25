@@ -1,5 +1,5 @@
   
-_The initial selected user scenarios (Daily Life in a Smart City and Collaborative Governance + may be others) need to be consistent. After final selection we will write for each character a descrption (e.g. Frank, age 28, studies .....) to be used in "Set the Scene - the Smart City of Bersabon"
+_The initial selected user scenarios (Daily Life in a Smart City and Collaborative Governance + may be others) need to be consistent. After final selection we will write for each character a descrption (e.g. Frank, age 28, studies .....) to be used in "Set the Scene" [[Setting-the-Scene]]
 . Extend and adapt them in order to address the agreed selection crieteria: 
 [[Usage-Scenario--Selection-Criteria]] 
 
