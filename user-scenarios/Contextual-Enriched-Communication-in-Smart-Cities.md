@@ -1,10 +1,7 @@
   
-_Merge the user scenarios below. Try to use the same character. Extend and adapt them in order to address:_
-* _End-user RT Communications with Context Data captured from sensors, Actuators control(?), content delivery and using identities / personas from different Identity providers._
-* _Interoperability with other domains._
-* _Show how different levels of trust impact service consume_
-* _Show multiparty/group communication eg public informative sessions organised by city authorities with remote participation from citizens each using different Identity Providers_
-* _Global Services delivery with dynamic service provisioning_
+_The initial selected user scenarios (Daily Life in a Smart City and Collaborative Governance + may be others) need to be consistent. After final selection we will write for each character a descrption (e.g. Frank, age 28, studies .....) to be used in "Set the Scene - the Smart City of Bersabon"
+. Extend and adapt them in order to address the agreed selection crieteria: 
+[] 
 
 ### Daily Life in a Smart City
 
