@@ -1,6 +1,5 @@
 ### Explanation 
-This section provides the current overview on all developed use cases. Theses developed use case are seen as building blocks for the user scenario. Hence ususally a user scenario consists of a variete of use cases. 
-The use cases and their description shall be used as requirements - input for technical work packages. 
+This section provides the current overview on all developed use cases. Theses developed use case are seen as building blocks for the user scenario. Hence ususally a user scenario consists of a variete of use cases. The use cases and their description shall be used as requirements - input for technical work packages. 
 The use cases are combined in logical groups. The current logical groups should be checked on consistency during the upcoming telephone conferences in March, providing a short explanation per group and detailed until end of march
 --------------------------------------------------------------------------------------------------------------
 
