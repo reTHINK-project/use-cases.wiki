@@ -15,7 +15,7 @@ From [Old Inn](Old-Inn-Smart-Boutique-Hotel) side we have:
 * [InnTalk Communication Service Provider](InnTalk-Business-Communication-Service-Provider);
 * [InnDealer Business Negotiation Service Provider](InnDealer-Business-Negotiation-Service-Provider);
 
-At the beginning both parties accepts to record the full conversation for future audit purposes with **Licence CC XY**.
+At the beginning both parties accepts to record the full conversation for future audit purposes with **Licence CC XY** which only allows shared resources including spoken words and messages to be available to involved parties. Other licences could give the power to fully control shared resources (eg after the conversation is over I can delete my recorded voice or I can set who can hear it) by their authors.
 
 The Business negotiation conversation started from the initial negotiation stage where [FoodDealer Negotiator](FoodDealer-Business-Negotiation-Service-Provider) provides coffee grain supply conditions in terms of amount, quality and SLA that is validated by [FoodDealer Negotiator](FoodDealer-Business-Negotiation-Service-Provider) and confirmed by [DeltiQ Smart Supplier](DeltiQ-Coffee-Grains-Smart-Supplier) sales agent. Along this negotiation conversation each side has their own negotiation experience according to their providers and business policies. When the final contract is proposed, an Agent from [Old Inn InnLaw Legal Services Provider](InnLaw-Legal-Services-Provider) is invited to join the conversation to review the contract. At the end the contract is digitally signed and the first supply is immediately provided still in time for the brunch.
 
