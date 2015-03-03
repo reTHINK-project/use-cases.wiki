@@ -1,6 +1,6 @@
 ##### Scenarios
 [Topics to be covered](Topics-to-Be-Addressed-in-User-Scenarios)<br/>
-[Selection Criteria](Scenario---Use-Cases-Selection-Criteria)<br/>
+[Selection Criteria](Usage-Scenario--Selection-Criteria)<br/>
 [Setting the Scene](Setting-the-Scene)
 ###### User Scenarios
 [Contextual Enriched Communication in Smart Cities](Contextual-Enriched-Communication-in-Smart-Cities)<br/>
