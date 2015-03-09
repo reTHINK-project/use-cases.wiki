@@ -36,7 +36,7 @@ A [Business Identity Provider](../blob/master/docs/D1.1/business-models/business
 
 ##### NetALL Network Provider
 
-A Regional Network Service Provider](../blob/master/docs/D1.1/business-models/business-roles.md#network-service-provider) featuring Dynamic QoS Provisioning and additional Network Services including a full set of Gateways and Media Servers to support basic Conversations among all existing legacy networks including GSM, PSTN, IMS, etc.
+A [Regional Network Service Provider](../blob/master/docs/D1.1/business-models/business-roles.md#network-service-provider) featuring Dynamic QoS Provisioning and additional Network Services including a full set of Gateways and Media Servers to support basic Conversations among all existing legacy networks including GSM, PSTN, IMS, etc.
 
 ##### NetCITY Network Provider
 
