@@ -17,9 +17,11 @@ The scenario involves the following Business Stakeholders:
 
 Old Inn Smart Boutique Hotel is a small and cosy Apartment Hotel located in old downtown of Bersabon. It targets young entrepreneurs that love enjoying city life. Old Inn takes advantage of advanced IoT technologies where each room can be dynamically and automatically configured to fulfill guests preferences including room decoration (e.g. digital paintings and environmental lights), room temperature, mattress stiffness, etc. It also take advantages of being located in a smart city offering tourist recommendations according to real time data provided by smart city of Bersabon services e.g. visit planning, tickets reservation, etc according to queues length and weather forecast. It was one of the first Apartment Hotels accepting the usage of customers power supply contracts in rented apartments.
 
-##### Pierre
+##### HyDev Software House
 
-Pierre is a [Business Service Consumer](../blob/master/docs/D1.1/business-models/business-roles.md#service-consumer) and the founder of a small Software Development company _get a nice name for it_. Besides the management tasks, Pierre is the CTO and still performs relevant Development tasks in the company since he is one of most well known experts in the new Hyperty Service Concept. 
+HyDev is a small [Software Development](../blob/master/docs/D1.1/business-models/business-roles.md#service-consumer) company founded by Pierre, leader in the development of Business Hyperties the new emergent Service concept developed by Pierre, who is still HyDev main Developer. 
+
+In order to be focused on his core activity (Hyperty Development), HyDev is a [Business Consumer](../blob/master/docs/D1.1/business-models/business-roles.md#service-consumer) of many external service providers, some of them also customers since they also use Hyperties developed by HyDev.
 
 ##### PowerQ Smart Energy Supplier
 
