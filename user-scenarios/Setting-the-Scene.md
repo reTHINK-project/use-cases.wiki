@@ -17,6 +17,17 @@ The scenario involves the following Business Stakeholders:
 
 Old Inn Smart Boutique Hotel is a small and cosy Apartment Hotel located in old downtown of Bersabon. It targets young entrepreneurs that love enjoying city life. Old Inn takes advantage of advanced IoT technologies where each room can be dynamically and automatically configured to fulfill guests preferences including room decoration (e.g. digital paintings and environmental lights), room temperature, mattress stiffness, etc. It also take advantages of being located in a smart city offering tourist recommendations according to real time data provided by smart city of Bersabon services e.g. visit planning, tickets reservation, etc according to queues length and weather forecast. It was one of the first Apartment Hotels accepting the usage of customers power supply contracts in rented apartments.
 
+##### Pierre
+
+Pierre is a [Business Service Consumer](../blob/master/docs/D1.1/business-models/business-roles.md#service-consumer) and the founder of a small Software Development company _get a nice name for it_. Besides the management tasks, Pierre is the CTO and still performs relevant Development tasks in the company since he is one of most well known experts in the new Hyperty Service Concept. 
+
+##### PowerQ Smart Energy Supplier
+
+A [Business Service Consumer](../blob/master/docs/D1.1/business-models/business-roles.md#service-consumer) from the Power Supply industry that is using an old and outdated power grid network.
+
+##### EnergyQ Smart Energy Supplier
+
+A [Business Service Consumer](../blob/master/docs/D1.1/business-models/business-roles.md#service-consumer) from the Power Supply industry with very competitive prices and a modern power grid network thanks to the usage of revolutionary P2P IoT enabled technologies supported by a large ecosystem of power prosumers alliance.
 
 ##### HackTalk Communication Service Provider
 
