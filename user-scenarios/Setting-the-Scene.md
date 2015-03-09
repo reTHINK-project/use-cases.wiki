@@ -15,23 +15,49 @@ The scenario involves the following Business Stakeholders:
 ##### [Smart City Council of Bersabon](Smart-City-of-Bersabon)
 ##### Old Inn Smart Boutique Hotel
 
-Old Inn Smart Boutique Hotel is a small and cosy Apartment Hotel located in old downtown of Bersabon. It targets young entrepreneurs that love enjoying city life. Old Inn takes advantage of advanced IoT technologies where each room can be dynamically and automatically configured to fulfill guests preferences including room decoration (e.g. digital paintings and environmental lights), room temperature, mattress stiffness, etc. It also take advantages of being located in a smart city offering tourist recommendations according to real time data provided by smart city [Bersabon](Smart-City-of-Bersabon) services e.g. visit planning, tickets reservation, etc according to queues length and weather forecast. It was one of the first Apartment Hotels accepting the usage of customers power supply contracts in rented apartments.
+Old Inn Smart Boutique Hotel is a small and cosy Apartment Hotel located in old downtown of Bersabon. It targets young entrepreneurs that love enjoying city life. Old Inn takes advantage of advanced IoT technologies where each room can be dynamically and automatically configured to fulfill guests preferences including room decoration (e.g. digital paintings and environmental lights), room temperature, mattress stiffness, etc. It also take advantages of being located in a smart city offering tourist recommendations according to real time data provided by smart city of Bersabon services e.g. visit planning, tickets reservation, etc according to queues length and weather forecast. It was one of the first Apartment Hotels accepting the usage of customers power supply contracts in rented apartments.
 
 
 ##### HackTalk Communication Service Provider
 
-A Business Communication Service Provider that is specialized in handling conversations for the Software Development Industry.
+A [Business Communication Service Provider](../blob/master/docs/D1.1/business-models/business-roles.md#communication-service-provider) that is specialized in handling communications for the Software Development Industry. _including IoT/M2M?_
 
-##### [InnTalk Communication Service Provider](InnTalk-Business-Communication-Service-Provider)
-##### [IAM4Food Identity Provider](Iam4food-Business-Identity-Provider)
-##### [IAM4Inn Identity Provider](IAM4Inn-Business-Identity-Provider)
-##### [NetALL Network Provider](NetALL-Network-Provider)
-##### [NetCITY Network Provider](NetCITY-Network-Provider)
-##### [InnBro Business Broker](InnBro-Hospitality-Business-Broker)
-##### [FoodDealer Negotiation Service Provider](FoodDealer-Business-Negotiation-Service-Provider)
-##### [InnDealer Negotiation Service Provider](InnDealer-Business-Negotiation-Service-Provider)
-##### [FoodLaw Legal Services Provider](FoodLaw-Legal-Services-Provider)
-##### [InnLaw Legal Services Provider](InnLaw-Legal-Services-Provider)
+##### PowerComm Communication Service Provider
+
+A [Business Communication Service Provider](../blob/master/docs/D1.1/business-models/business-roles.md#communication-service-provider) that is specialized in handling communications for the Energy Supply Industry. _including IoT/M2M?_
+
+##### IamPower Identity Provider
+
+A [Business Identity Provider](../blob/master/docs/D1.1/business-models/business-roles.md#identity-service-provider) that is specialized in Identity Management services for the Energy Supply Industry.
+
+##### iHacker Identity Provider
+
+A [Business Identity Provider](../blob/master/docs/D1.1/business-models/business-roles.md#identity-service-provider) that is specialized in Identity Management services for the Software Development SME Industry.
+
+##### NetALL Network Provider
+
+A Regional Network Service Provider](../blob/master/docs/D1.1/business-models/business-roles.md#network-service-provider) featuring Dynamic QoS Provisioning and additional Network Services including a full set of Gateways and Media Servers to support basic Conversations among all existing legacy networks including GSM, PSTN, IMS, etc.
+
+##### NetCITY Network Provider
+
+A small [Network Service Provider](../blob/master/docs/D1.1/business-models/business-roles.md#network-service-provider) managed by Smart City of Bersadon that features basic Dynamic QoS Provisioning.
+
+##### BigHacker Business Broker
+
+[Business Broker](../blob/master/docs/D1.1/business-models/business-roles.md#business-broker) that coordinates and mediates a service delivery ecosystem targeting the Software Development SMEs.
+
+##### PowerDealer Negotiation Application Service Provider
+
+A [Business Negotiation Application Service Provider](../blob/master/docs/D1.1/business-models/business-roles.md#application-service-provider) that is specialized in managing business negotiations for the Energy Supplier Industry.
+
+##### HackDealer Negotiation Application Service Provider
+
+A [Business Negotiation Application Service Provider](../blob/master/docs/D1.1/business-models/business-roles.md#application-service-provider) that is specialized in managing business negotiations for the Software Development SME Industry.
+
+##### HackinLaw Legal Application Service Provider
+
+A [Legal Application Service Provider](../blob/master/docs/D1.1/business-models/business-roles.md#application-service-provider) that is specialized in assisting the Software Development SME Industry with Legal services.
+
 ##### (Young) Alice, Citizen of Bersabon
 ##### (Older) Bob, Citizen of Bersabon
 ##### SME / Individual Entrepreneur e.g. City Guide Expert service provider
@@ -42,4 +68,3 @@ A Business Communication Service Provider that is specialized in handling conver
 ##### Peter 45, leads Bersabon Events
 ##### Frank aged 23, student tourist 
 ##### Mary 36 and her family, 2 Kids 
-
