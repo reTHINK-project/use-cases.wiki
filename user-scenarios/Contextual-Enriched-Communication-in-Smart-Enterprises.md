@@ -22,21 +22,30 @@ The Business negotiation conversation started from the initial negotiation stage
 
 **Derived Use Cases**
 
-[M2M Business Workflow Communication](../../issues/87)
+[M2M Business Workflow Communication](../issues/87)
 
-[Dynamic Context Aware Deployment of Business Policies](../../issues/88)
+[Dynamic Context Aware Deployment of Business Policies](../issues/88)
 
-[Service Personalisation for Business Consumers](../../issues/89)
+[Service Personalisation for Business Consumers](../issues/89)
 
-[pre-paid M2M Communication](../../issues/90)
+[pre-paid M2M Communication](../issues/90)
 
-[Service Recommendation by Business Broker](../../issues/91)
+[Service Recommendation by Business Broker](../issues/91)
 
-[H2H Conversation Browsing](../../issues/92)
+[H2H Conversation Browsing](../issues/92)
 
-[Business Identity in H2H Communication](../../issues/93)
+[Business Identity in H2H Communication](../issues/93)
 
-[Context Aware Contact Center](../../issues/94)
+[Context Aware Contact Center](../issues/94)
 
+[H2H Conversation with QoS](../issues/67)
+
+[Business Workflow for H2H Conversation](../issues/96)
+
+[External Collaborative / Assistant Services in H2H Conversations](../issues/97)
+
+[Always Connected with the Trusful Ones](../issues/4)
+
+[Communication Data Licensing](../issues/98)
 
 ***
