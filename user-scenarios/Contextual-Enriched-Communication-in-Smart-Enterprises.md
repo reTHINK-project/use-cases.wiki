@@ -48,4 +48,8 @@ The Business negotiation conversation started from the initial negotiation stage
 
 [Communication Data Licensing](../issues/98)
 
+[M2M Always Connected in Trustful Domains for Multi vendor devices](../issues/5)
+
+[M2M Seamless connected with Trustful domains](../issues/6)
+
 ***
