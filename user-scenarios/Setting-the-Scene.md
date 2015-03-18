@@ -80,13 +80,16 @@ A [Business Negotiation Application Service Provider](../blob/master/docs/D1.1/b
 
 A [Legal Application Service Provider](../blob/master/docs/D1.1/business-models/business-roles.md#application-service-provider) that is specialized in assisting the Software Development SME Industry with Legal services.
 
+------------------------------------------------------------------------------------------------
+The following section provides actors
+------------------------------------------------------------------------------------------------
+
 ##### (Young) Alice, Citizen of Bersabon
 ##### (Older) Bob, Citizen of Bersabon
-##### SME / Individual Entrepreneur e.g. City Guide Expert service provider
 ##### eHealth Individual Entrepreneur expert
 ##### Legal Regional Authority covering all cities e.g. European Court of Justice
 ##### Digital Service Delivery Regulator ruling eg digital service portability
 ##### Lisa 29 year old Lisa, works at Bersabon Events a local event agency 
-##### Peter 45, leads Bersabon Events
+##### SME / Individual Entrepreneur e.g. City Guide Expert service providerPeter 45, leads Bersabon Events
 ##### Frank aged 23, student tourist 
 ##### Mary 36 and her family, 2 Kids 
