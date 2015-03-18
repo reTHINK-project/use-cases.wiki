@@ -32,14 +32,24 @@ Personas of Alice, Bob, Lisa, Peter ... need to be established!
 ------------------------------------------------------------------------------------------------
 The following section provides stakeholders
 ------------------------------------------------------------------------------------------------
-The scenario involves the following Business Stakeholders:
+The Smart City scenario involves different groups of stakeholders:
 
-##### [Smart City Council of Bersabon](Smart-City-of-Bersabon)
-##### Owner of Old Inn Smart Boutique Hotel 
-##### Video Surveillance service provider
+### Public institutions 
 ##### Public transport company
 ##### Police - Municipalties
+##### [Smart City Council of Bersabon](Smart-City-of-Bersabon)
 ##### Kindergarten: tweety
+##### Bersabon School
+
+### Private Business institutions
+#### Owner of Old Inn Smart Boutique Hotel 
+#### Video Surveillance service provider
+#### Direct your drone 
+
+### Service Provider
+#### Certified identity service provider
+
+
 
 
 
@@ -112,3 +122,4 @@ The following section provides actors
 ##### Mary 36 and her family, 2 Kids 
 ##### Sensors
 ##### Video cameras - rich media entities
+##### Drones
