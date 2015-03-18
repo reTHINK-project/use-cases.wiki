@@ -3,11 +3,13 @@ _`The scenario should be demonstrable in WP6. Each trial site can simulate one o
 # City of Bersabon 
 **(description to be continued, e.g. concerning required technical elements like sensors)** 
 **Please all team members place your ideas and enrich the Smart City Scenary**
-Bersabon is a typical European city situated at a medium size river and a population of 750 thousand citizens. The city is well known for its cultural institutions, parks or nightlife and is therefore not only attractive for its citizens but also for tourists. To enhance quality of life, the city council puts much effort in various future topics, like reduction of traffic pollution. In order to receive real time information on City conditions the authorities use a variety of different kinds of sensor data. For example to reveive air quality data, in each of the 16 neighborhoods a variety of sensors are in use. They are located along some radial highways but also at some main places. Some sensors are located in streetlights to validate current traffic, measure air quality or to provide information about available parking spots.   
+Bersabon is a typical European city situated at a medium size river and a population of 750 thousand citizens. The city is well known for its cultural institutions, parks or nightlife and is therefore not only attractive for its citizens but also for tourists. To enhance quality of life, the city council puts much effort in various future topics, like reduction of traffic pollution. In order to receive real time information on City conditions the authorities use a variety of different kinds of sensor data. For example to reveive air quality data, in each of the 16 neighborhoods a variety of sensors are in use. They are located along some radial highways but also at some main places. Some sensors are located in streetlights to validate current traffic, measure air quality or to provide information about available parking spots.  
+Furthermore city authoriies use video surveillance to keep the city safe and secure. Public transportation companies use video surveillance to provide a new service called "Bus in time", where video cameras check the number of people waiting at bus stops. This enables them to react on peak times or in case special events happen. 
 In addition they launched a mobile city app called “Participate”, which provides local static and real time information, exchange possibilities between government authorities and citizens or between citizens themselves and enables citizen participation via a voting function. The city plans to integrate heatmaps providing real time information from their city sensors into Participate, e.g. providing information on the air quality across the city. 
 Since the City managed to establish a future driven mindset, most people use smartphones and a bustling digital start up scene has established. 
 Their dedicated meeting place is the Old Inn Smart Boutique Hotel. It is a small and cosy Apartment Hotel located in old downtown of Bersabon. The nice old building includes also the Cafe Night&Day and is well known among the digital scene. It targets young entrepreneurs that love enjoying city life in combination with a relaxed place for work and meet. 
 Old Inn takes advantage of advanced IoT technologies where each room can be dynamically and automatically configured to fulfill guests preferences including room decoration (e.g. digital paintings and environmental lights), room temperature, mattress stiffness, etc. It also take advantages of being located in a smart city offering tourist recommendations according to real time data provided by smart city of Bersabon services e.g. visit planning, tickets reservation, etc according to queues length and weather forecast. It was one of the first Apartment Hotels accepting the usage of customers power supply contracts in rented apartments.
+
 It is Wedenesday and we follow some citizens and visitors of Bersbon, which are 31 year old Alice, her friend Bob being 33, 29 year old Lisa, Peter a 45 year old head of an event agency, the student tourist Frank aged 23 and the family of 36 year old Marie. 
 
 Personas of Alice, Bob, Lisa, Peter ... need to be established!
@@ -22,7 +24,11 @@ The following section provides stakeholders
 The scenario involves the following Business Stakeholders:
 
 ##### [Smart City Council of Bersabon](Smart-City-of-Bersabon)
-##### Old Inn Smart Boutique Hotel
+##### Owner of Old Inn Smart Boutique Hotel 
+##### Video Surveillance service provider
+##### Public transport company
+##### Police - Municipalties
+##### Kindergarten: tweety
 
 
 
@@ -93,3 +99,5 @@ The following section provides actors
 ##### SME / Individual Entrepreneur e.g. City Guide Expert service providerPeter 45, leads Bersabon Events
 ##### Frank aged 23, student tourist 
 ##### Mary 36 and her family, 2 Kids 
+##### Sensors
+##### Video cameras - rich media entities
