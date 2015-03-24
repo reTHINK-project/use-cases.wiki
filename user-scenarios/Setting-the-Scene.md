@@ -3,8 +3,7 @@ _`The scenario should be demonstrable in WP6. Each trial site can simulate one o
 # City of Bersabon 
 **(description to be continued, e.g. concerning required technical elements like sensors)** 
 **Please all team members place your ideas and enrich the Smart City Scenary**
-.
-**DE: A lot of this actually should be going into "Usage Scenarios". In my opinion, a setting the scene is hardly more than one paragraph to describe the environment all usage scenarios are taking place in. Some kind of "it was a dark and stormy night ..."**
+_DE: A lot of this actually should be going into "Usage Scenarios". In my opinion, a setting the scene is hardly more than one paragraph to describe the environment all usage scenarios are taking place in. Some kind of "it was a dark and stormy night ..."_
 Bersabon is a typical European city situated at a medium size river and a population of 750 thousand citizens. The city is well known for its cultural institutions, parks or nightlife and is therefore not only attractive for its citizens but also for tourists. To enhance quality of life, the city council puts much effort in various future topics, like reduction of traffic pollution. 
 
 In order to receive real time information on City conditions the authorities use a variety of different kinds of sensor data. For example to reveive air quality data, in each of the 16 neighborhoods a variety of sensors are in use. They are located along some radial highways but also at some main places. Some sensors are located in streetlights to validate current traffic, measure air quality or to provide information about available parking spots.  
