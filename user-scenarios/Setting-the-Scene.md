@@ -3,6 +3,7 @@ _`The scenario should be demonstrable in WP6. Each trial site can simulate one o
 # City of Bersabon 
 **(description to be continued, e.g. concerning required technical elements like sensors)** 
 **Please all team members place your ideas and enrich the Smart City Scenary**
+_JS: The following or some domains of a smart city scenario shall be used: Smart Economy, Smart Mobility, Smart Environment, Smart Governance, Smart People, Smart Lving. _
 
 _DE: A lot of this actually should be going into "Usage Scenarios". In my opinion, a setting the scene is hardly more than one paragraph to describe the environment all usage scenarios are taking place in. Some kind of "it was a dark and stormy night ..."_
 
@@ -19,10 +20,6 @@ City authorities followed citizen request for mobile open government and provide
 Two examples are the local Kindergarten and School, where parents can contact and steer video cameras in order to see if their child is still at the institute.  
 
 Since the City managed to establish a future driven mindset, most people use smartphones and a bustling digital start up scene has established. City authorities encourage them to develop and test new ideas easily, so they allowed a drone based delivery service called "Direct your drone", enabling real time location based delivery of goods to reduce the CO2 footprint of the city. The service allows customers to redirect a drone towards the customers' location in real time! 
-
-
-Their dedicated meeting place is the Old Inn Smart Boutique Hotel. It is a small and cosy Apartment Hotel located in old downtown of Bersabon. The nice old building includes also the Cafe Night&Day and is well known among the digital scene. It targets young entrepreneurs that love enjoying city life in combination with a relaxed place for work and meet. 
-Old Inn takes advantage of advanced IoT technologies where each room can be dynamically and automatically configured to fulfill guests preferences including room decoration (e.g. digital paintings and environmental lights), room temperature, mattress stiffness, etc. It also take advantages of being located in a smart city offering tourist recommendations according to real time data provided by smart city of Bersabon services e.g. visit planning, tickets reservation, etc according to queues length and weather forecast. It was one of the first Apartment Hotels accepting the usage of customers power supply contracts in rented apartments.
 
 It is Wedenesday and we follow some citizens and visitors of Bersbon, which are 31 year old Alice, her friend Bob being 33, 29 year old Lisa, Peter a 45 year old head of an event agency, the student tourist Frank aged 23 and the family of 36 year old Marie. 
 
