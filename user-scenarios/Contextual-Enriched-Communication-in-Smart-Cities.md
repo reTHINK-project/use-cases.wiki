@@ -72,6 +72,9 @@ Suddenly the phone vibrates and she receives a notification from "Participate". 
 
 #### HOTEL GUEST WEB APPLICATION
 
+Their dedicated meeting place is the Old Inn Smart Boutique Hotel. It is a small and cosy Apartment Hotel located in old downtown of Bersabon. The nice old building includes also the Cafe Night&Day and is well known among the digital scene. It targets young entrepreneurs that love enjoying city life in combination with a relaxed place for work and meet. 
+Old Inn takes advantage of advanced IoT technologies where each room can be dynamically and automatically configured to fulfill guests preferences including room decoration (e.g. digital paintings and environmental lights), room temperature, mattress stiffness, etc. It also take advantages of being located in a smart city offering tourist recommendations according to real time data provided by smart city of Bersabon services e.g. visit planning, tickets reservation, etc according to queues length and weather forecast. It was one of the first Apartment Hotels accepting the usage of customers power supply contracts in rented apartments.
+
 A web application for hotel is available for their guests, so they can choose amenities in advance and control with their guest-room phone/tablet lights, TV, blinds.
 
 In particular the use case will proceed as following: 
