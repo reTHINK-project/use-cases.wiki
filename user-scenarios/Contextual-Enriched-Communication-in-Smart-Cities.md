@@ -4,6 +4,10 @@ _The initial selected user scenarios (Daily Life in a Smart City and Collaborati
 [[Usage-Scenario--Selection-Criteria]] 
 
 ### Smart People
+--------------------------------------------------------------------------------------------------------------
+## Smart People User Scenario 1: Context based communication wil be used as core scenario for phase 1 - end of April 2015. All other scenarios need to be enhanced and placed into a better flow and context in the following phases 2,3 ... 
+--------------------------------------------------------------------------------------------------------------
+
 #### Smart People User Scenario 1: Context based communication 
  
 Alice wants to meet her long time friend Bob. Both are registered users of the communication service provider “TalkNow”. Alice calls Bob who’s identifier she knows, of course. They arrange to meet in a nearby café one hour later and they talk about everybody and his dog. Among other things, Bob tells Alice about a new location he discovered recently and Alice promises to go and visit it with him soon.
@@ -32,7 +36,13 @@ Frank arrived in Bersabon on Friday morning. In the terminal building of the air
 At night, Alice is invited to a party. Arriving to the party, Alice's friend writes her that he cannot make it. Alice does not know anybody else at the party. She queries her service provider for a list of nearby users and retrieves publicly available information from those users to make it easier to strike up a conversation. 
 The Party is great and Alice is having a great time but, suddenly, her smartphone started furiously vibrating. It is about her 90 year old grand mother, Carol. She lives alone just a few hundred meters far from the Party location. The notification she has received is serious. The assisting living system installed in Carol's home has reported a possible fall of Carol with very low level of blood pressure according to data captured from different sensors including a live video stream that shows a immobilized image of Carol. Alice immediately decides to leave the Party and run to Grand Mother home while she setup an Emergency Conversation with a specialized Human Assistance. Sensed Data collected from Carol's assisting living system is shared in real-time with the Emergency Human Assistance and a Processing Context service that continuously analyses and updates Carol diagnosis. According to the diagnosis the service decides to add a doctor to the Emergency Conversation in order to provide the most appropriate support. In the meanwhile, Alice arrives to Carol's home and assists her with the remote support of the Emergency Doctor. Fortunately, Carol's recovered with no need to have local intervention of the Emergency Service, What a night!
 
-#### User Scenario 2: Conetxt based communication: 
+### Smart Health Care Scnario 2: Enriched Activity Communication within an e health Service
+
+* Alice is a young girl who practices sport regularly. She uses sensors that monitor her vital signs (pulse, oxygen capacity, etc) and mobile applications that monitor her training sessions and competition events (speed, timing, distance, geolocation, cumulative altitude, calories, etc). All this information is sent to the monitoring center in real time where it is processed to offer recommendations and warnings if required. Alice can complete this information with her feelings after the session or even she can make a video call with one of the experts.
+
+* Bob is a sixty-two year old man with cardiac diseases that needs a routine monitoring of certain vital signs provided by medical sensors. Some of them are wearables but he also needs measures from devices at home or at hospital. If Bob suffers an alert from one of the wearables sensors, an expert from monitoring center will contact him by phone to clarify his activity and his position. If Bob doesn’t answer the call, a geolocation message is sent from Bob’s mobile phone to the monitoring center to act according the assistance protocols.
+
+#### User Scenario 3: Conetxt based communication: 
 Neighborhood communication & interaction services
 
 Bob has moved to Bersabon and wants to meet new friends with similar hobbies and interests in his new neighborhood. He is registered as user of communication service “TalkNow”. Once he moved to Bersabon, he received an information by "Talk Now" that he could get in contact with people in Bersabon easily allowing a service called "Participate" to collaborate with "Talk now". Bob is happy, since suddenly he has the opportunity to start a contact request about who in his neighborhood is interested to meet Sunday in the park for playing football. Bob’s contact request will be showed at a pin board (within Participate) of every neighbor of Bob, who has specified “football” as a hobby in their profile. Bob’s contact request will be posted not only on the pin board of those neighbors, who are using the same communication service as Bob, but at the pin board of all neighbors, whose communication services provide an interface to “Participate”. All neighbors of Bob, who retrieve Bob’s contact request in their pin board, are free to answer it. Bob has the possibility to create a group and add all interested neighbors to his group. Bob as well as all other members of the group are able to start a group audio or video call or a group chat with all other members of the group with a single click. @pchainho: I would suggest to have a notification about a recommendation to subscribe the "Bersabon" Group where different members area using the Participate App but other members could use other Apps not just Participate
@@ -64,20 +74,13 @@ The city administration of Bersabon is planning to rebuild an old, historic buil
 Alice wants to participate in this discussion. She is made aware of the discussion platform via QR codes on billboards around town. She scans one of these barcodes and is forwarded directly to the discussion. Now, Alice can send messages, which are then published anonymously. This allows the people of Bersabon to argue about benefits and drawbacks of the project without getting to know each other's identity. Anyhow, in case a participant publishes illegal of offending material, the city administration of Bersabon is able to trace the material back to it's author.
 
 **Derived Use Cases**
- 
  [Anonymous Conversation](../../issues/63)
 
-
---------------------------------------------------------------------------------------------------------------
-# The following scenarios will be used in a later phase of the project. As of today (23.02.2015) they are not in scope!!!!
---------------------------------------------------------------------------------------------------------------
-
-### Neighbourhood scenario
+### Smart Governance User Scenario 3: Neighbourhood scenario
 Marie, her husband Bernard and the two children aged 2 Frederick and 5 Julia live in a nice terrace house in a quiet neighborhood in the outer areas of Bersabon. It is lovely sunny day and Marie is on the way to their Kindergarten to pick up the childrern. She loves the option to ckeck via the Kindergarten application "Tweety" if her kids are well. Once she iniates the video surveillance service, the service recognises her and zooms to the kid she selects. She smiles as she could see how Julia seems to explain to another kid the structure of a little bridge build in a sandbed. 
 Suddenly the phone vibrates and she receives a notification from "Participate". She reads through information provided by city authorities, that they plan to close their kindergarten. She is not overwhelmed! Besides the given information and Q&A section, she looks also at the current comments of other citizens. Since she knows that Linda and Karl, two other parents she knows well, will have the same problem, she sends a text message to them parents in order to meet and discuss the matter face to face. While doing that she receives a phone answering request from a person called Carol. Since she doesn’t know a “Carol” she wants to refuse the call, while she detects an icon next to her name. Since the icon is identical with the logo of her kindergarten it reminds her, that Carol is therefore also part of the parent community of the kindergarten and she accepts the call. Carol asks her about her about the planned new position of the kindergarten and which option she would prefer. But Marie hasn’t seen the voting request yet. After the phone call she reads through the urban planning information of Bersabon
 ‘s authorities. Via “Participate” she writes Bernard a message out of this context, to check that information as well. Bernard who has been in some meetings all day receives a notification about changes in “Participate”. Although he knows that the information is from Marie he did not open it directly since he received via “Participate”. Therefore he knows that it has to deal with any city related topics and is therefore less urgent. Having some time now, he scrolls through the information and checks the new situation. He writes back to Marie about his thoughts and waits for her final decision to set up his vote.       
 
-### Smart Economy 
 #### User Scenario 1: HOTEL GUEST WEB APPLICATION
 
 Their dedicated meeting place is the Old Inn Smart Boutique Hotel. It is a small and cosy Apartment Hotel located in old downtown of Bersabon. The nice old building includes also the Cafe Night&Day and is well known among the digital scene. It targets young entrepreneurs that love enjoying city life in combination with a relaxed place for work and meet. 
@@ -106,8 +109,11 @@ In particular the use case will proceed as following:
 * Charging System
 * Hotel staff
 
-### Enriched Activity Communication within an e health Service
+### Smart Environment
 
-* Alice is a young girl who practices sport regularly. She uses sensors that monitor her vital signs (pulse, oxygen capacity, etc) and mobile applications that monitor her training sessions and competition events (speed, timing, distance, geolocation, cumulative altitude, calories, etc). All this information is sent to the monitoring center in real time where it is processed to offer recommendations and warnings if required. Alice can complete this information with her feelings after the session or even she can make a video call with one of the experts.
+Develop user scenario using city wide sensors e.g. using air sensors in streetlights, smart bins
 
-* Bob is a sixty-two year old man with cardiac diseases that needs a routine monitoring of certain vital signs provided by medical sensors. Some of them are wearables but he also needs measures from devices at home or at hospital. If Bob suffers an alert from one of the wearables sensors, an expert from monitoring center will contact him by phone to clarify his activity and his position. If Bob doesn’t answer the call, a geolocation message is sent from Bob’s mobile phone to the monitoring center to act according the assistance protocols.
+### Smart Mobility
+
+Develop user scenarios towards sharing economy, smart logistics - e.g. drones, autonomous driving
+
