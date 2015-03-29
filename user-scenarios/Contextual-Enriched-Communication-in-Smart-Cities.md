@@ -3,6 +3,13 @@ _The initial selected user scenarios (Daily Life in a Smart City and Collaborati
 . Extend and adapt them in order to address the agreed selection crieteria: 
 [[Usage-Scenario--Selection-Criteria]] 
 
+### Smart People
+
+Alice wants to meet her long time friend Bob. Both are registered users of the communication service provider “TalkNow”. Alice calls Bob who’s identifier she knows, of course. They arrange to meet in a nearby café one hour later and they talk about everybody and his dog. Among other things, Bob tells Alice about a new location he discovered recently and Alice promises to go and visit it with him soon.
+A few hours later, Alice receives a call from Lisa, an event manager. They met at a party last weekend and exchanged their contacts. Lisa is a user of the communication service “Participate”. She tells Lisa about a new project. She is on the scout for a location for a business event she is going to organize. What a coincident. Alice tells Lisa about her friend Bob’s discovery and sends her the address. Lisa is very interested and wants to discuss it with her boss Peter, so she calls him. Peter, also a user of “Participate”, likes the idea and recommends an expert for interior decoration by the name Catherine Decorette. 
+Lisa drives to the location with the help of the location data provided by Alice. As soon as she reaches her target she searches for Catherine via her directory service and tries to establish a video call with her. Because Lisa does so with a verified and therefor a identity considered to be trustworthy, Catherine accepts the call. They discuss Catherine’s potential employment and Lisa shows Catherine the location.
+The quality of the transmitted video stream is that good that Catherine is able to use the stills do draft some of the ideas they discussed during the video call. She submits them to Lisa for further consideration.
+
 ### Daily Life in a Smart City
 
 - start scenario - to be extended during the project -
@@ -12,11 +19,8 @@ Asking her service provider on the basis of these collected data, she is recomme
 A week later, she is going downtown, and runs into a large crowd that seems to be looking at something. Her smartphone vibrates and notifies her about a new message by someone in the vicinity. She opens the group chat that automatically formed and sees a picture someone has taken and posted to the group: It seems to be from the center of the crowd, there is a street performer. Alice takes part in the conversation pseudonymously.
 On her way back home, she sees a note on the highest tree of her neighborhood. On it, there is a QR-code. She scans it with her smartphone and enters a group discussion about the removal of the tree.
 
-_recommendation: May be we should only focus on this section for the initial phase, since we could derive the initial challenges we wanted to tackle! _
-Alice wants to meet her long time friend Bob. Both are registered users of the communication service provider “TalkNow”. Alice calls Bob who’s identifier she knows, of course. They arrange to meet in a nearby café one hour later and they talk about everybody and his dog. Among other things, Bob tells Alice about a new location he discovered recently and Alice promises to go and visit it with him soon.
-A few hours later, Alice receives a call from Lisa, an event manager. They met at a party last weekend and exchanged their contacts. Lisa is a user of the communication service “Participate”. She tells Lisa about a new project. She is on the scout for a location for a business event she is going to organize. What a coincident. Alice tells Lisa about her friend Bob’s discovery and sends her the address. Lisa is very interested and wants to discuss it with her boss Peter, so she calls him. Peter, also a user of “Participate”, likes the idea and recommends an expert for interior decoration by the name Catherine Decorette. 
-Lisa drives to the location with the help of the location data provided by Alice. As soon as she reaches her target she searches for Catherine via her directory service and tries to establish a video call with her. Because Lisa does so with a verified and therefor a identity considered to be trustworthy, Catherine accepts the call. They discuss Catherine’s potential employment and Lisa shows Catherine the location.
-The quality of the transmitted video stream is that good that Catherine is able to use the stills do draft some of the ideas they discussed during the video call. She submits them to Lisa for further consideration.
+
+
 
 
 At night, Alice is invited to a party. Arriving to the party, Alice's friend writes her that he cannot make it. Alice does not know anybody else at the party. She queries her service provider for a list of nearby users and retrieves publicly available information from those users to make it easier to strike up a conversation. 
