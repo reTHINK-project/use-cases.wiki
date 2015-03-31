@@ -97,15 +97,15 @@ A small [Network Service Provider](../blob/master/docs/D1.1/business-models/busi
 
 ##### PowerDealer Negotiation Application Service Provider
 
-A [Business Negotiation Application Service Provider](../blob/master/docs/D1.1/business-models/business-roles.md#application-service-provider) that is specialized in managing business negotiations for the Energy Supplier Industry.
+A [Business Negotiation Assisting Service Provider](../blob/master/docs/D1.1/business-models/business-roles.md#collaborative-assistant-service-provider) that is specialized in managing business negotiations for the Energy Supplier Industry.
 
 ##### HackDealer Negotiation Application Service Provider
 
-A [Business Negotiation Application Service Provider](../blob/master/docs/D1.1/business-models/business-roles.md#application-service-provider) that is specialized in managing business negotiations for the Software Development SME Industry.
+A [Business Negotiation Assisting Service Provider](../blob/master/docs/D1.1/business-models/business-roles.md#collaborative-assistant-service-provider) that is specialized in managing business negotiations for the Software Development SME Industry.
 
 ##### HackinLaw Legal Application Service Provider
 
-A [Legal Application Service Provider](../blob/master/docs/D1.1/business-models/business-roles.md#application-service-provider) that is specialized in assisting the Software Development SME Industry with Legal services.
+A [Legal Assisting Service Provider](../blob/master/docs/D1.1/business-models/business-roles.md#collaborative-assistant-service-provider) that is specialized in assisting the Software Development SME Industry with Legal services.
 
 ------------------------------------------------------------------------------------------------
 The following section provides actors
