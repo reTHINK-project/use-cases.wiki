@@ -211,6 +211,35 @@ A web application for people who rent their apartments is able to provide a temp
 ##### Associated Use Cases
 * tbd
 
+### Smart Health Care
+
+#### User Scenario 1: Emergency medically assisted intervention
+
+Alice an injured person is rescued by a team providing elementary first aid. Alice is fitted with embedded devices to monitor her physiological parameters. The intervention is filmed and broadcasted in real-time to the Emergency Relief Center (ERC). The physiological parameters of Alice when available are also transmitted to the center. The center supports the intervention by providing if necessary, advanced medical advices to the intervention team. In the case where Alice has been identified, the ERC may consult her medical record and may transfer the relevant information to the response team. If Alice should be hospitalized, the ERC determines and warns the most appropriate hospital to welcome her. The hospital anticipates Alice 's arrival. The ERC establishes a direct contact between the response team and hospital destination that takes over.
+
+##### Actors/ Roles
+* injured person
+* response team
+* sensors
+* ERC support team
+* hospital team
+* medical records data basis
+
+##### Associated Use Cases
+* tbd
+
+#### User Scenario 2: Emergency intervention in a disaster 
+
+Alice is responsible of an intervention team specialized in disasters. Each member of the team has during operations, a camera, a microphone and headphones as well as embedded devices to monitor the level of immediate danger of the disaster. This information is transferred in real-time to Alice who organizes and conducts from her control station, the overall outcome of the intervention. Alice assesses risks to which her team members are submitted and accordingly defines and deploys her strategy to fight against the disaster. Alice communicates with her team by favoring in the downward direction, the communication mode of 1 to n; 1 to 1 communications are however possible between Alice and one member of the team or between team members.
+
+##### Actors/ Roles
+* Team leader
+* team member
+* sensors 
+
+##### Associated Use Cases
+* tbd
+
 ### Smart Environment
 
 Develop user scenario using city wide sensors e.g. using air sensors in streetlights, smart bins
