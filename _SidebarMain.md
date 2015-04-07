@@ -5,7 +5,7 @@
 ###### User Scenarios
 [Contextual Enriched Communication in Smart Cities](Contextual-Enriched-Communication-in-Smart-Cities)<br/>
 > [Smart People](Contextual-Enriched-Communication-in-Smart-Cities#smart-people)<br/>
-> [Daily Life](Contextual-Enriched-Communication-in-Smart-Cities#daily-life-in-a-smart-city)<br/>
+> [Smart Living](Contextual-Enriched-Communication-in-Smart-Cities#smart-living)<br/>
 > [Collaborative Governance](Contextual-Enriched-Communication-in-Smart-Cities#Collaborative-Governance)<br/>
 > [Health](Contextual-Enriched-Communication-in-Smart-Cities#Enriched-Activity-Communication-within-an-e-health-Service)<br/>
 > [Tourism](Contextual-Enriched-Communication-in-Smart-Cities#Tourism-in-a-Smart-City)<br/>
