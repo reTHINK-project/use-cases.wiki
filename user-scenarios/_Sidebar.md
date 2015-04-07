@@ -4,6 +4,7 @@
 [Setting the Scene](Setting-the-Scene)
 ###### User Scenarios
 [Contextual Enriched Communication in Smart Cities](Contextual-Enriched-Communication-in-Smart-Cities)<br/>
+> [Smart People](Contextual-Enriched-Communication-in-Smart-Cities#smart-people)
 > [Daily Life](Contextual-Enriched-Communication-in-Smart-Cities#daily-life-in-a-smart-city)<br/>
 > [Collaborative Governance](Contextual-Enriched-Communication-in-Smart-Cities#Collaborative-Governance)<br/>
 > [Health](Contextual-Enriched-Communication-in-Smart-Cities#Enriched-Activity-Communication-within-an-e-health-Service)<br/>
