@@ -14,6 +14,9 @@ A few hours later, Alice receives a call from Lisa, an event manager. They met a
 Lisa drives to the location with the help of the location data provided by Alice. As soon as she reaches her target she searches for Catherine via her directory service and tries to establish a video call with her. Because Lisa does so with a verified and therefor a identity considered to be trustworthy, Catherine accepts the call. They discuss Catherine’s potential employment and Lisa shows Catherine the location.
 The quality of the transmitted video stream is that good that Catherine is able to use the stills do draft some of the ideas they discussed during the video call. She submits them to Lisa for further consideration.
 
+##### Actors/ Roles
+* tbd
+
 ##### Associated Use Cases:
 * [#67 H2H Conversation with QoS](https://github.com/reTHINK-project/use-cases/issues/67)
 * [#38 Trust](https://github.com/reTHINK-project/use-cases/issues/38)
@@ -27,6 +30,9 @@ Asking her service provider on the basis of these collected data, she is recomme
 A week later, she is going downtown, and runs into a large crowd that seems to be looking at something. Her smartphone vibrates and notifies her about a new message by someone in the vicinity. She opens the group chat that automatically formed and sees a picture someone has taken and posted to the group: It seems to be from the center of the crowd, there is a street performer. Alice takes part in the conversation pseudonymously.
 On her way back home, she sees a note on the highest tree of her neighborhood. On it, there is a QR-code. She scans it with her smartphone and enters a group discussion about the removal of the tree.
 
+##### Actors/ Roles
+* tbd
+
 ##### Associated Use Cases:
 * [#71 Recommendation by friend](https://github.com/reTHINK-project/use-cases/issues/71)
 * [#72 Recommendation by service Provider based on context and preferences](https://github.com/reTHINK-project/use-cases/issues/72)
@@ -38,6 +44,9 @@ _adapt to let Frank use his "participate" like app that is provided from his hom
 
 Frank arrived in Bersabon on Friday morning. In the terminal building of the airport he sees an advertisement of the city app “Participate” and a QR code next to it. He downloads the app and reads through the welcome page and enters a Nickname. In the next step he is asked some questions about himself, his preferences and the Hotel he is staying in to enhance his stay. Perfect! The hotel his envisaged on a map and he can ask for the best route. The application provides him with the quickest public transportation route and best ticket options. Sitting in the underground he looks through some recommendations provided via the application, based on his preferences. He reads about a pub crawl tonight. After he read some comments from other participants he decides to participate since he has no appointment for tonight. After the Hotel check in, he starts his site seeing tour. He searches for the location of the film museum and receives additionally the information, that there is long waiting queue currently. A blinking button saying “Guided Tour in Esperanto” catches his eyeball. He presses the button and a smile runs over his face. Since he has provided his mother tongue during the welcome process he is informed that already 7 other group members from his country have joined the group. The information on the page tells him, that in case more than 7 people request for a conducted tour in Esperanto there will be a tour in 3 hours. He quickly checks in for the group and is informed that for reservation and payment purposes he needs to provide his name and the hotel where he stays for verification purposes. Once the hotel content management system approves his name his group reservation is confirmed. At the museum he quickly finds his group on the map. The tour is perfect and he tells his new party about the pub crawl and gets some other ideas for the next day from them. 
 
+##### Actors/ Roles
+* tbd
+
 ##### Associated Use Cases
 * tbd
 
@@ -47,13 +56,20 @@ Frank arrived in Bersabon on Friday morning. In the terminal building of the air
 At night, Alice is invited to a party. Arriving to the party, Alice's friend writes her that he cannot make it. Alice does not know anybody else at the party. She queries her service provider for a list of nearby users and retrieves publicly available information from those users to make it easier to strike up a conversation. 
 The Party is great and Alice is having a great time but, suddenly, her smartphone started furiously vibrating. It is about her 90 year old grand mother, Carol. She lives alone just a few hundred meters far from the Party location. The notification she has received is serious. The assisting living system installed in Carol's home has reported a possible fall of Carol with very low level of blood pressure according to data captured from different sensors including a live video stream that shows a immobilized image of Carol. Alice immediately decides to leave the Party and run to Grand Mother home while she setup an Emergency Conversation with a specialized Human Assistance. Sensed Data collected from Carol's assisting living system is shared in real-time with the Emergency Human Assistance and a Processing Context service that continuously analyses and updates Carol diagnosis. According to the diagnosis the service decides to add a doctor to the Emergency Conversation in order to provide the most appropriate support. In the meanwhile, Alice arrives to Carol's home and assists her with the remote support of the Emergency Doctor. Fortunately, Carol's recovered with no need to have local intervention of the Emergency Service, What a night!
 
+##### Actors/ Roles
+* tbd
+
+##### Associated Use Cases
+* tbd
+
+
 #### Smart Living User Scenario 2: Smart Health Care - Enriched Activity Communication within an e health Service
 
 * Alice is a young girl who practices sport regularly. She uses sensors that monitor her vital signs (pulse, oxygen capacity, etc) and mobile applications that monitor her training sessions and competition events (speed, timing, distance, geolocation, cumulative altitude, calories, etc). All this information is sent to the monitoring center in real time where it is processed to offer recommendations and warnings if required. Alice can complete this information with her feelings after the session or even she can make a video call with one of the experts.
 
 * Bob is a sixty-two year old man with cardiac diseases that needs a routine monitoring of certain vital signs provided by medical sensors. Some of them are wearables but he also needs measures from devices at home or at hospital. If Bob suffers an alert from one of the wearables sensors, an expert from monitoring center will contact him by phone to clarify his activity and his position. If Bob doesn’t answer the call, a geolocation message is sent from Bob’s mobile phone to the monitoring center to act according the assistance protocols.
 
-##### Actors
+##### Actors/ Roles
 * Sensors
 * Humans (Patient, Medical assistance service)
 
@@ -65,6 +81,12 @@ The Party is great and Alice is having a great time but, suddenly, her smartphon
 #### Smart Living User Scenario 3: Conetxt based communication - Neighborhood communication & interaction services
 
 Bob has moved to Bersabon and wants to meet new friends with similar hobbies and interests in his new neighborhood. He is registered as user of communication service “TalkNow”. Once he moved to Bersabon, he received an information by "Talk Now" that he could get in contact with people in Bersabon easily allowing a service called "Participate" to collaborate with "Talk now". Bob is happy, since suddenly he has the opportunity to start a contact request about who in his neighborhood is interested to meet Sunday in the park for playing football. Bob’s contact request will be showed at a pin board (within Participate) of every neighbor of Bob, who has specified “football” as a hobby in their profile. Bob’s contact request will be posted not only on the pin board of those neighbors, who are using the same communication service as Bob, but at the pin board of all neighbors, whose communication services provide an interface to “Participate”. All neighbors of Bob, who retrieve Bob’s contact request in their pin board, are free to answer it. Bob has the possibility to create a group and add all interested neighbors to his group. Bob as well as all other members of the group are able to start a group audio or video call or a group chat with all other members of the group with a single click. @pchainho: I would suggest to have a notification about a recommendation to subscribe the "Bersabon" Group where different members area using the Participate App but other members could use other Apps not just Participate
+
+##### Actors/ Roles
+* tbd
+
+##### Associated Use Cases
+* tbd
 
 ### Smart Governance: 
 #### Smart Governance User Scenario 1: Mobile location based sensing 
@@ -87,13 +109,22 @@ Arriving at the agency she wants to tell her boss Peter about it, but he’s not
 
 She smiles as she receives an incoming call from Peter within Participate. Peter is quite enthusiastic about her idea and asks for additional information, but Lisa could not help  him. Therefore Peter tells her, that he will ask his questions within the “city group”, which interconnects business and city authorities in a closed group. Since he finds Lisa’s idea interesting he posts a question concerning the building and the final building completion date.   
 
+##### Actors/ Roles
+* tbd
+
+##### Associated Use Cases
+* tbd
+
 #### Smart Governance User Scenario 2: Anonymous Mobile Collaborative Governance
 
 The city administration of Bersabon is planning to rebuild an old, historic building that has been mostly destroyed by an earthquake. As the project would be very cost intensive, the city administration wants to allow the people of Bersabon to discuss the matter. In order to preserve privacy, everyone should be able to join the discussion anonymously as an optional feature. Communication with the discussion platform is facilitated via an open platform, which allows any communication client to submit messages and follow the general discussion. Identities of the participating individuals are checked by a background service.
 Alice wants to participate in this discussion. She is made aware of the discussion platform via QR codes on billboards around town. She scans one of these barcodes and is forwarded directly to the discussion. Now, Alice can send messages, which are then published anonymously. This allows the people of Bersabon to argue about benefits and drawbacks of the project without getting to know each other's identity. Anyhow, in case a participant publishes illegal of offending material, the city administration of Bersabon is able to trace the material back to it's author.
 
-**Derived Use Cases**
- [Anonymous Conversation](../../issues/63)
+##### Actors/ Roles
+* tbd
+
+##### Associated Use Cases
+* [#63 H2H Anonymus Conversation](https://github.com/reTHINK-project/use-cases/issues/63)
 
 #### Smart Governance User Scenario 3: Neighbourhood scenario
 
@@ -121,7 +152,7 @@ In particular the use case will proceed as following:
 * At the check out the guest choose to include in the main bill the additional cost of Wi-Fi, but to pay the complimentary amenities in a second bill. 
 * The guest is waiting for his taxi, but he is allowed to use the hotel Wi-Fi during 4 extra hours. He is not able to see the remote control functionality in the web application. 
 
-##### Actors 
+##### Actors/ Roles
 
 * Hotel guest
 * Guest Web application
@@ -130,6 +161,9 @@ In particular the use case will proceed as following:
 * Wi-Fi administration system
 * Charging System
 * Hotel staff
+
+##### Associated Use Cases
+* tbd
 
 #### User Scenario 2: SMART WEAR APPLICATION (?)
 
@@ -142,17 +176,12 @@ A web application is able to discover and gather the different data (and brands)
 * Smart wear
 * third party
 
+##### Associated Use Cases
+* tbd
+
 #### User Scenario 3: APARTMENT RENTAL MONITORING AND CONTROL APPLICATION
 
 A web application for people who rent their apartments is able to provide a temporary and limited control of the lights and appliances to the tenders. The application provides an insight of the power consumption, allows controlling remotely power outlets and provides a temporary Wi-Fi connection. The householder defines the Internet policies (bandwidth, content filter, expiring date, etc.) and is able to see the electricity consumed by the tenant.  When the contract between the tender and householder finish, the tenant is not able to control or have any insight of the apartment. 
-
-##### Actors
-* Householder
-* Guest/tenant
-* Rent Apartment Web Portal
-* Web application
-* Apartment sensors:  lights, appliances, smoke & fire alarms, power outlets
-* Wi-Fi access point
 
 ##### Service Subscription
 * The householder subscribes to the rent apartment portal to rent his apartment during the holidays. He has some smart appliances, sensors in the lights and power outlets. 
@@ -164,6 +193,17 @@ A web application for people who rent their apartments is able to provide a temp
 * He wants to download some music in a P2P site, but he is not able to do it.
 * When he is on his way to the subway, he receives an alarm that the iron is turned on and he comes back inmediatly. 
 * At the time of his check out, the application verifies that he didn’t exceed the electricity threshold and disable the Wi-Fi connection.
+
+##### Actors/ Roles
+* Householder
+* Guest/tenant
+* Rent Apartment Web Portal
+* Web application
+* Apartment sensors:  lights, appliances, smoke & fire alarms, power outlets
+* Wi-Fi access point
+
+##### Associated Use Cases
+* tbd
 
 ### Smart Environment
 
