@@ -15,6 +15,12 @@ A few hours later, Alice receives a call from Lisa, an event manager. They met a
 Lisa drives to the location with the help of the location data provided by Alice. As soon as she reaches her target she searches for Catherine via her directory service and tries to establish a video call with her. Because Lisa does so with a verified and therefor a identity considered to be trustworthy, Catherine accepts the call. They discuss Catherine’s potential employment and Lisa shows Catherine the location.
 The quality of the transmitted video stream is that good that Catherine is able to use the stills do draft some of the ideas they discussed during the video call. She submits them to Lisa for further consideration.
 
+Associated Use Cases:
+[#67 H2H Conversation with QoS](https://github.com/reTHINK-project/use-cases/issues/67)
+[#38 Trust](https://github.com/reTHINK-project/use-cases/issues/38)
+[#1 H2H Conversation with single CSP](https://github.com/reTHINK-project/use-cases/issues/1)
+[#2 H2H inter-domain manageable conversation](https://github.com/reTHINK-project/use-cases/issues/2)
+
 #### Smart People User Scenario 2: Individual contextual services 
 Daily Life in a Smart City 
 
