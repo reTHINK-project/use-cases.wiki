@@ -7,7 +7,7 @@
 > [Smart People](Contextual-Enriched-Communication-in-Smart-Cities#smart-people)<br/>
 > [Smart Living](Contextual-Enriched-Communication-in-Smart-Cities#smart-living)<br/>
 > [Smart Governance](Contextual-Enriched-Communication-in-Smart-Cities#smart-governance)<br/>
-> [Health](Contextual-Enriched-Communication-in-Smart-Cities#Enriched-Activity-Communication-within-an-e-health-Service)<br/>
+> [Smart Economy](Contextual-Enriched-Communication-in-Smart-Cities#smart-econonmy)<br/>
 > [Tourism](Contextual-Enriched-Communication-in-Smart-Cities#Tourism-in-a-Smart-City)<br/>
 >** [Guest in a Smart Hotel](Contextual-Enriched-Communication-in-Smart-Cities#THOTEL-GUEST-WEB-APPLICATION)<br/>
 
