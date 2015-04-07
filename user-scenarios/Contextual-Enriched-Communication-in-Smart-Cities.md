@@ -4,9 +4,8 @@ _The initial selected user scenarios (Daily Life in a Smart City and Collaborati
 [[Usage-Scenario--Selection-Criteria]] 
 
 ### Smart People
---------------------------------------------------------------------------------------------------------------
+
 Smart People User Scenario 1: Context based communication wil be used as core scenario for phase 1 - end of April 2015. All other scenarios need to be enhanced and placed into a better flow and context in the following phases 2,3 ... 
---------------------------------------------------------------------------------------------------------------
 
 #### Smart People User Scenario 1: Context based communication 
  
