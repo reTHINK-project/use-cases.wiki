@@ -8,8 +8,8 @@
 > [Smart Living](Contextual-Enriched-Communication-in-Smart-Cities#smart-living)<br/>
 > [Smart Governance](Contextual-Enriched-Communication-in-Smart-Cities#smart-governance)<br/>
 > [Smart Economy](Contextual-Enriched-Communication-in-Smart-Cities#smart-econonmy)<br/>
-> [Tourism](Contextual-Enriched-Communication-in-Smart-Cities#Tourism-in-a-Smart-City)<br/>
->** [Guest in a Smart Hotel](Contextual-Enriched-Communication-in-Smart-Cities#THOTEL-GUEST-WEB-APPLICATION)<br/>
+> [Smart Environment](Contextual-Enriched-Communication-in-Smart-Cities#smart-environment)<br/>
+> [Smart Mobility](Contextual-Enriched-Communication-in-Smart-Cities#smart-mobility)<br/>
 
 [Contextual Enriched Communication in Smart Enterprises](Contextual-Enriched-Communication-in-Smart-Enterprises)<br/>
 [Collaborative Entrepreneurship in Smart Cities](Collaborative-entrepreneurship-in-Smart-Cities)<br/>
