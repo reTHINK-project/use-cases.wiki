@@ -54,6 +54,15 @@ The Party is great and Alice is having a great time but, suddenly, her smartphon
 
 * Bob is a sixty-two year old man with cardiac diseases that needs a routine monitoring of certain vital signs provided by medical sensors. Some of them are wearables but he also needs measures from devices at home or at hospital. If Bob suffers an alert from one of the wearables sensors, an expert from monitoring center will contact him by phone to clarify his activity and his position. If Bob doesn’t answer the call, a geolocation message is sent from Bob’s mobile phone to the monitoring center to act according the assistance protocols.
 
+##### Actors
+* Sensors
+* Humans (Patient, Medical assistance service)
+
+Associated Use Cases:
+* [#1 H2H Conversation with single CSP](https://github.com/reTHINK-project/use-cases/issues/1)
+* [#69 Data Call (M2M)](https://github.com/reTHINK-project/use-cases/issues/69)
+* [#70 Information Reception from a sensor](https://github.com/reTHINK-project/use-cases/issues/70)
+
 #### User Scenario 3: Conetxt based communication: 
 Neighborhood communication & interaction services
 
