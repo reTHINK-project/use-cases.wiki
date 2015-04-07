@@ -47,7 +47,7 @@ Frank arrived in Bersabon on Friday morning. In the terminal building of the air
 At night, Alice is invited to a party. Arriving to the party, Alice's friend writes her that he cannot make it. Alice does not know anybody else at the party. She queries her service provider for a list of nearby users and retrieves publicly available information from those users to make it easier to strike up a conversation. 
 The Party is great and Alice is having a great time but, suddenly, her smartphone started furiously vibrating. It is about her 90 year old grand mother, Carol. She lives alone just a few hundred meters far from the Party location. The notification she has received is serious. The assisting living system installed in Carol's home has reported a possible fall of Carol with very low level of blood pressure according to data captured from different sensors including a live video stream that shows a immobilized image of Carol. Alice immediately decides to leave the Party and run to Grand Mother home while she setup an Emergency Conversation with a specialized Human Assistance. Sensed Data collected from Carol's assisting living system is shared in real-time with the Emergency Human Assistance and a Processing Context service that continuously analyses and updates Carol diagnosis. According to the diagnosis the service decides to add a doctor to the Emergency Conversation in order to provide the most appropriate support. In the meanwhile, Alice arrives to Carol's home and assists her with the remote support of the Emergency Doctor. Fortunately, Carol's recovered with no need to have local intervention of the Emergency Service, What a night!
 
-### Smart Health Care Scnario 2: Enriched Activity Communication within an e health Service
+#### Smart Living User Scenario 2: Smart Health Care - Enriched Activity Communication within an e health Service
 
 * Alice is a young girl who practices sport regularly. She uses sensors that monitor her vital signs (pulse, oxygen capacity, etc) and mobile applications that monitor her training sessions and competition events (speed, timing, distance, geolocation, cumulative altitude, calories, etc). All this information is sent to the monitoring center in real time where it is processed to offer recommendations and warnings if required. Alice can complete this information with her feelings after the session or even she can make a video call with one of the experts.
 
@@ -62,8 +62,7 @@ The Party is great and Alice is having a great time but, suddenly, her smartphon
 * [#69 Data Call (M2M)](https://github.com/reTHINK-project/use-cases/issues/69)
 * [#70 Information Reception from a sensor](https://github.com/reTHINK-project/use-cases/issues/70)
 
-#### User Scenario 3: Conetxt based communication: 
-Neighborhood communication & interaction services
+#### Smart Living User Scenario 3: Conetxt based communication - Neighborhood communication & interaction services
 
 Bob has moved to Bersabon and wants to meet new friends with similar hobbies and interests in his new neighborhood. He is registered as user of communication service “TalkNow”. Once he moved to Bersabon, he received an information by "Talk Now" that he could get in contact with people in Bersabon easily allowing a service called "Participate" to collaborate with "Talk now". Bob is happy, since suddenly he has the opportunity to start a contact request about who in his neighborhood is interested to meet Sunday in the park for playing football. Bob’s contact request will be showed at a pin board (within Participate) of every neighbor of Bob, who has specified “football” as a hobby in their profile. Bob’s contact request will be posted not only on the pin board of those neighbors, who are using the same communication service as Bob, but at the pin board of all neighbors, whose communication services provide an interface to “Participate”. All neighbors of Bob, who retrieve Bob’s contact request in their pin board, are free to answer it. Bob has the possibility to create a group and add all interested neighbors to his group. Bob as well as all other members of the group are able to start a group audio or video call or a group chat with all other members of the group with a single click. @pchainho: I would suggest to have a notification about a recommendation to subscribe the "Bersabon" Group where different members area using the Participate App but other members could use other Apps not just Participate
 
@@ -96,14 +95,13 @@ Alice wants to participate in this discussion. She is made aware of the discussi
 **Derived Use Cases**
  [Anonymous Conversation](../../issues/63)
 
-### Smart Governance User Scenario 3: Neighbourhood scenario
+#### Smart Governance User Scenario 3: Neighbourhood scenario
+
 Marie, her husband Bernard and the two children aged 2 Frederick and 5 Julia live in a nice terrace house in a quiet neighborhood in the outer areas of Bersabon. It is lovely sunny day and Marie is on the way to their Kindergarten to pick up the childrern. She loves the option to ckeck via the Kindergarten application "Tweety" if her kids are well. Once she iniates the video surveillance service, the service recognises her and zooms to the kid she selects. She smiles as she could see how Julia seems to explain to another kid the structure of a little bridge build in a sandbed. 
 Suddenly the phone vibrates and she receives a notification from "Participate". She reads through information provided by city authorities, that they plan to close their kindergarten. She is not overwhelmed! Besides the given information and Q&A section, she looks also at the current comments of other citizens. Since she knows that Linda and Karl, two other parents she knows well, will have the same problem, she sends a text message to them parents in order to meet and discuss the matter face to face. While doing that she receives a phone answering request from a person called Carol. Since she doesn’t know a “Carol” she wants to refuse the call, while she detects an icon next to her name. Since the icon is identical with the logo of her kindergarten it reminds her, that Carol is therefore also part of the parent community of the kindergarten and she accepts the call. Carol asks her about her about the planned new position of the kindergarten and which option she would prefer. But Marie hasn’t seen the voting request yet. After the phone call she reads through the urban planning information of Bersabon
 ‘s authorities. Via “Participate” she writes Bernard a message out of this context, to check that information as well. Bernard who has been in some meetings all day receives a notification about changes in “Participate”. Although he knows that the information is from Marie he did not open it directly since he received via “Participate”. Therefore he knows that it has to deal with any city related topics and is therefore less urgent. Having some time now, he scrolls through the information and checks the new situation. He writes back to Marie about his thoughts and waits for her final decision to set up his vote.       
 
 ### Smart Econonmy
-
-
 
 #### User Scenario 1: HOTEL GUEST WEB APPLICATION
 
@@ -133,7 +131,8 @@ In particular the use case will proceed as following:
 * Charging System
 * Hotel staff
 
-#### User Scenario 2: SMART WEAR APPLICATION
+#### User Scenario 2: SMART WEAR APPLICATION (?)
+
 A web application is able to discover and gather the different data (and brands) coming from “smart wear” such as tennis shoes, shirts, clocks, belts, etc. The data comes in different formats but the system parse and correlates the information. The data is available as a dashboard in the website and the user is allowed to share this data with his fellows (social network), coach or with social security.
 
 
@@ -144,6 +143,7 @@ A web application is able to discover and gather the different data (and brands)
 * third party
 
 #### User Scenario 3: APARTMENT RENTAL MONITORING AND CONTROL APPLICATION
+
 A web application for people who rent their apartments is able to provide a temporary and limited control of the lights and appliances to the tenders. The application provides an insight of the power consumption, allows controlling remotely power outlets and provides a temporary Wi-Fi connection. The householder defines the Internet policies (bandwidth, content filter, expiring date, etc.) and is able to see the electricity consumed by the tenant.  When the contract between the tender and householder finish, the tenant is not able to control or have any insight of the apartment. 
 
 ##### Actors
