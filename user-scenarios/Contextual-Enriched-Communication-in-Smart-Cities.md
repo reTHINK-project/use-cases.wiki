@@ -16,10 +16,10 @@ Lisa drives to the location with the help of the location data provided by Alice
 The quality of the transmitted video stream is that good that Catherine is able to use the stills do draft some of the ideas they discussed during the video call. She submits them to Lisa for further consideration.
 
 Associated Use Cases:
-[#67 H2H Conversation with QoS](https://github.com/reTHINK-project/use-cases/issues/67)
-[#38 Trust](https://github.com/reTHINK-project/use-cases/issues/38)
-[#1 H2H Conversation with single CSP](https://github.com/reTHINK-project/use-cases/issues/1)
-[#2 H2H inter-domain manageable conversation](https://github.com/reTHINK-project/use-cases/issues/2)
+* [#67 H2H Conversation with QoS](https://github.com/reTHINK-project/use-cases/issues/67)
+* [#38 Trust](https://github.com/reTHINK-project/use-cases/issues/38)
+* [#1 H2H Conversation with single CSP](https://github.com/reTHINK-project/use-cases/issues/1)
+* [#2 H2H inter-domain manageable conversation](https://github.com/reTHINK-project/use-cases/issues/2)
 
 #### Smart People User Scenario 2: Individual contextual services 
 Daily Life in a Smart City 
