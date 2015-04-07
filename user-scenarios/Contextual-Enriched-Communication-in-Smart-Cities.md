@@ -132,6 +132,12 @@ Marie, her husband Bernard and the two children aged 2 Frederick and 5 Julia liv
 Suddenly the phone vibrates and she receives a notification from "Participate". She reads through information provided by city authorities, that they plan to close their kindergarten. She is not overwhelmed! Besides the given information and Q&A section, she looks also at the current comments of other citizens. Since she knows that Linda and Karl, two other parents she knows well, will have the same problem, she sends a text message to them parents in order to meet and discuss the matter face to face. While doing that she receives a phone answering request from a person called Carol. Since she doesn’t know a “Carol” she wants to refuse the call, while she detects an icon next to her name. Since the icon is identical with the logo of her kindergarten it reminds her, that Carol is therefore also part of the parent community of the kindergarten and she accepts the call. Carol asks her about her about the planned new position of the kindergarten and which option she would prefer. But Marie hasn’t seen the voting request yet. After the phone call she reads through the urban planning information of Bersabon
 ‘s authorities. Via “Participate” she writes Bernard a message out of this context, to check that information as well. Bernard who has been in some meetings all day receives a notification about changes in “Participate”. Although he knows that the information is from Marie he did not open it directly since he received via “Participate”. Therefore he knows that it has to deal with any city related topics and is therefore less urgent. Having some time now, he scrolls through the information and checks the new situation. He writes back to Marie about his thoughts and waits for her final decision to set up his vote.       
 
+##### Actors/ Roles
+* tbd
+
+##### Associated Use Cases
+* tbd
+
 ### Smart Econonmy
 
 #### User Scenario 1: HOTEL GUEST WEB APPLICATION
