@@ -30,7 +30,9 @@ A week later, she is going downtown, and runs into a large crowd that seems to b
 On her way back home, she sees a note on the highest tree of her neighborhood. On it, there is a QR-code. She scans it with her smartphone and enters a group discussion about the removal of the tree.
 
 ##### Associated Use Cases:
-* tbd
+* [#71 Recommendation by friend](https://github.com/reTHINK-project/use-cases/issues/71)
+* [#72 Recommendation by service Provider based on context and preferences](https://github.com/reTHINK-project/use-cases/issues/72)
+* [#15 Retrieving public information from nearby people](https://github.com/reTHINK-project/use-cases/issues/15)
 
 ### Smart People user scenario 3: 
 Tourism in a Smart City
