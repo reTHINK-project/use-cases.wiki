@@ -20,8 +20,7 @@ The quality of the transmitted video stream is that good that Catherine is able 
 * [#1 H2H Conversation with single CSP](https://github.com/reTHINK-project/use-cases/issues/1)
 * [#2 H2H inter-domain manageable conversation](https://github.com/reTHINK-project/use-cases/issues/2)
 
-#### Smart People User Scenario 2: Individual contextual services 
-Daily Life in a Smart City 
+#### Smart People User Scenario 2: Individual contextual services - Daily Life in a Smart City 
 
 Going through her daily life, Alice is collecting data on her smartphone, locally storing locations she frequently visits, sensors she retrieves information from, and news websites about the latest movies with her favorite actor.
 Asking her service provider on the basis of these collected data, she is recommended a cinema she hasn’t been to that plays a movie with an actor that people like that also like her favorite actor. Before going to the movies, Alice is also recommended a new restaurant that offers a special opening promotion.
@@ -33,8 +32,7 @@ On her way back home, she sees a note on the highest tree of her neighborhood. O
 * [#72 Recommendation by service Provider based on context and preferences](https://github.com/reTHINK-project/use-cases/issues/72)
 * [#15 Retrieving public information from nearby people](https://github.com/reTHINK-project/use-cases/issues/15)
 
-### Smart People user scenario 3: 
-Tourism in a Smart City
+### Smart People user scenario 3: Tourism in a Smart City
 
 _adapt to let Frank use his "participate" like app that is provided from his home smart city but that is able to be used in other cities like Bersabon_
 
