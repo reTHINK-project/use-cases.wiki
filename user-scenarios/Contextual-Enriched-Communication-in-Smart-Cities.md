@@ -15,7 +15,7 @@ A few hours later, Alice receives a call from Lisa, an event manager. They met a
 Lisa drives to the location with the help of the location data provided by Alice. As soon as she reaches her target she searches for Catherine via her directory service and tries to establish a video call with her. Because Lisa does so with a verified and therefor a identity considered to be trustworthy, Catherine accepts the call. They discuss Catherine’s potential employment and Lisa shows Catherine the location.
 The quality of the transmitted video stream is that good that Catherine is able to use the stills do draft some of the ideas they discussed during the video call. She submits them to Lisa for further consideration.
 
-Associated Use Cases:
+##### Associated Use Cases:
 * [#67 H2H Conversation with QoS](https://github.com/reTHINK-project/use-cases/issues/67)
 * [#38 Trust](https://github.com/reTHINK-project/use-cases/issues/38)
 * [#1 H2H Conversation with single CSP](https://github.com/reTHINK-project/use-cases/issues/1)
@@ -29,7 +29,7 @@ Asking her service provider on the basis of these collected data, she is recomme
 A week later, she is going downtown, and runs into a large crowd that seems to be looking at something. Her smartphone vibrates and notifies her about a new message by someone in the vicinity. She opens the group chat that automatically formed and sees a picture someone has taken and posted to the group: It seems to be from the center of the crowd, there is a street performer. Alice takes part in the conversation pseudonymously.
 On her way back home, she sees a note on the highest tree of her neighborhood. On it, there is a QR-code. She scans it with her smartphone and enters a group discussion about the removal of the tree.
 
-Associated Use Cases:
+##### Associated Use Cases:
 * tbd
 
 ### Smart People user scenario 3: 
@@ -39,7 +39,7 @@ _adapt to let Frank use his "participate" like app that is provided from his hom
 
 Frank arrived in Bersabon on Friday morning. In the terminal building of the airport he sees an advertisement of the city app “Participate” and a QR code next to it. He downloads the app and reads through the welcome page and enters a Nickname. In the next step he is asked some questions about himself, his preferences and the Hotel he is staying in to enhance his stay. Perfect! The hotel his envisaged on a map and he can ask for the best route. The application provides him with the quickest public transportation route and best ticket options. Sitting in the underground he looks through some recommendations provided via the application, based on his preferences. He reads about a pub crawl tonight. After he read some comments from other participants he decides to participate since he has no appointment for tonight. After the Hotel check in, he starts his site seeing tour. He searches for the location of the film museum and receives additionally the information, that there is long waiting queue currently. A blinking button saying “Guided Tour in Esperanto” catches his eyeball. He presses the button and a smile runs over his face. Since he has provided his mother tongue during the welcome process he is informed that already 7 other group members from his country have joined the group. The information on the page tells him, that in case more than 7 people request for a conducted tour in Esperanto there will be a tour in 3 hours. He quickly checks in for the group and is informed that for reservation and payment purposes he needs to provide his name and the hotel where he stays for verification purposes. Once the hotel content management system approves his name his group reservation is confirmed. At the museum he quickly finds his group on the map. The tour is perfect and he tells his new party about the pub crawl and gets some other ideas for the next day from them. 
 
-Associated Use Cases
+##### Associated Use Cases
 * tbd
 
 ### Smart Living 
@@ -58,7 +58,7 @@ The Party is great and Alice is having a great time but, suddenly, her smartphon
 * Sensors
 * Humans (Patient, Medical assistance service)
 
-Associated Use Cases:
+##### Associated Use Cases:
 * [#1 H2H Conversation with single CSP](https://github.com/reTHINK-project/use-cases/issues/1)
 * [#69 Data Call (M2M)](https://github.com/reTHINK-project/use-cases/issues/69)
 * [#70 Information Reception from a sensor](https://github.com/reTHINK-project/use-cases/issues/70)
