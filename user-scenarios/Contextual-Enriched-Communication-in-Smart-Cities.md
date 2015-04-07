@@ -94,6 +94,9 @@ Suddenly the phone vibrates and she receives a notification from "Participate". 
 ‘s authorities. Via “Participate” she writes Bernard a message out of this context, to check that information as well. Bernard who has been in some meetings all day receives a notification about changes in “Participate”. Although he knows that the information is from Marie he did not open it directly since he received via “Participate”. Therefore he knows that it has to deal with any city related topics and is therefore less urgent. Having some time now, he scrolls through the information and checks the new situation. He writes back to Marie about his thoughts and waits for her final decision to set up his vote.       
 
 ### Smart Econonmy
+
+
+
 #### User Scenario 1: HOTEL GUEST WEB APPLICATION
 
 Their dedicated meeting place is the Old Inn Smart Boutique Hotel. It is a small and cosy Apartment Hotel located in old downtown of Bersabon. The nice old building includes also the Cafe Night&Day and is well known among the digital scene. It targets young entrepreneurs that love enjoying city life in combination with a relaxed place for work and meet. 
@@ -121,6 +124,38 @@ In particular the use case will proceed as following:
 * Wi-Fi administration system
 * Charging System
 * Hotel staff
+
+#### User Scenario 2: SMART WEAR APPLICATION
+A web application is able to discover and gather the different data (and brands) coming from “smart wear” such as tennis shoes, shirts, clocks, belts, etc. The data comes in different formats but the system parse and correlates the information. The data is available as a dashboard in the website and the user is allowed to share this data with his fellows (social network), coach or with social security.
+
+
+##### Actors
+* User
+* Web application
+* Smart wear
+* third party
+
+#### User Scenario 3: APARTMENT RENTAL MONITORING AND CONTROL APPLICATION
+A web application for people who rent their apartments is able to provide a temporary and limited control of the lights and appliances to the tenders. The application provides an insight of the power consumption, allows controlling remotely power outlets and provides a temporary Wi-Fi connection. The householder defines the Internet policies (bandwidth, content filter, expiring date, etc.) and is able to see the electricity consumed by the tenant.  When the contract between the tender and householder finish, the tenant is not able to control or have any insight of the apartment. 
+
+##### Actors
+* Householder
+* Guest/tenant
+* Rent Apartment Web Portal
+* Web application
+* Apartment sensors:  lights, appliances, smoke & fire alarms, power outlets
+* Wi-Fi access point
+
+##### Service Subscription
+* The householder subscribes to the rent apartment portal to rent his apartment during the holidays. He has some smart appliances, sensors in the lights and power outlets. 
+* Once he is registered he is able to use the web application, with this he is able to discover all the sensors available at his apartment. He configures his dashboard view, and the view to his guest. For example, some power outlets, as the one used by the refrigerator won’t be allowed to be switch off by any guest.
+* The user configures the policies to use the Wi-Fi Connection. He allows to navigate in any portal but denies P2P communication, since he doesn’t want to be charged with a fine. He decided that Wi-Fi connectivity should expire the last day of his guest at 3:00 pm. He also sets the system to deliver a welcome message to the tenant.
+* Someone coming from another country wants to rent the apartment during 5 days and arrange his stay via the rent apartment portal. He receives a message with an access code to the web application.
+* When the tenant arrives at the apartment, he is able to access to the web application, where grants him access to Internet and see the welcome message of the householder.
+* The tenant is able to see the dashboard of sensors and power consumption at the web application.
+* He wants to download some music in a P2P site, but he is not able to do it.
+* When he is on his way to the subway, he receives an alarm that the iron is turned on and he comes back inmediatly. 
+* At the time of his check out, the application verifies that he didn’t exceed the electricity threshold and disable the Wi-Fi connection.
 
 ### Smart Environment
 
