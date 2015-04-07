@@ -32,7 +32,7 @@ On her way back home, she sees a note on the highest tree of her neighborhood. O
 * [#72 Recommendation by service Provider based on context and preferences](https://github.com/reTHINK-project/use-cases/issues/72)
 * [#15 Retrieving public information from nearby people](https://github.com/reTHINK-project/use-cases/issues/15)
 
-### Smart People user scenario 3: Tourism in a Smart City
+#### Smart People user scenario 3: Tourism in a Smart City
 
 _adapt to let Frank use his "participate" like app that is provided from his home smart city but that is able to be used in other cities like Bersabon_
 
