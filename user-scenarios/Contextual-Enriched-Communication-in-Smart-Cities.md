@@ -36,7 +36,9 @@ A week later, she is going downtown, and runs into a large crowd that seems to b
 On her way back home, she sees a note on the highest tree of her neighborhood. On it, there is a QR-code. She scans it with her smartphone and enters a group discussion about the removal of the tree.
 
 ##### Actors/ Roles
-* tbd
+* Private user Alice and other anonymous private users
+* Communication Service Provider
+* Identity Provider
 
 ##### Associated Use Cases:
 * [#15 Retrieving public information from nearby people] (https://github.com/reTHINK-project/use-cases/issues/15)
