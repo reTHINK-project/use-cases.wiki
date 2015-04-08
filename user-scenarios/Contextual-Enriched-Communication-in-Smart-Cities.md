@@ -39,6 +39,22 @@ On her way back home, she sees a note on the highest tree of her neighborhood. O
 * tbd
 
 ##### Associated Use Cases:
+* [#15 Retrieving public information from nearby people] (https://github.com/reTHINK-project/use-cases/issues/15)
+* [#19 Online social network friends] (https://github.com/reTHINK-project/use-cases/issues/19)
+* [#28 Being at a validated area] (https://github.com/reTHINK-project/use-cases/issues/28)
+* [#35 Messaging] (https://github.com/reTHINK-project/use-cases/issues/35)
+* [#36 Social Network] (https://github.com/reTHINK-project/use-cases/issues/36)
+* [#63 H2H Anonymous Conversation](https://github.com/reTHINK-project/use-cases/issues/63)
+* [#64 Human Context Presence Management](https://github.com/reTHINK-project/use-cases/issues/64)
+* [#44 Discovery of new entities](https://github.com/reTHINK-project/use-cases/issues/44)
+* [#36 Social Network](https://github.com/reTHINK-project/use-cases/issues/36)
+* [#72 Recommendation by service provider based on context and preference](https://github.com/reTHINK-project/use-cases/issues/72)
+* [#71 Recommendation by friend](https://github.com/reTHINK-project/use-cases/issues/71)
+* [#78 Interests](https://github.com/reTHINK-project/use-cases/issues/78)
+* [#77 Unknown identities](https://github.com/reTHINK-project/use-cases/issues/77)
+* [#80 AdHoc community](https://github.com/reTHINK-project/use-cases/issues/80)
+* [#85 H2H Partial Anonymous Conversation](https://github.com/reTHINK-project/use-cases/issues/85)
+* [#86 H2H Multiparty communication](https://github.com/reTHINK-project/use-cases/issues/86)
 * [#71 Recommendation by friend](https://github.com/reTHINK-project/use-cases/issues/71)
 * [#72 Recommendation by service Provider based on context and preferences](https://github.com/reTHINK-project/use-cases/issues/72)
 * [#15 Retrieving public information from nearby people](https://github.com/reTHINK-project/use-cases/issues/15)
@@ -252,4 +268,3 @@ Develop user scenario using city wide sensors e.g. using air sensors in streetli
 ### Smart Mobility
 
 Develop user scenarios towards sharing economy, smart logistics - e.g. drones, autonomous driving
-
