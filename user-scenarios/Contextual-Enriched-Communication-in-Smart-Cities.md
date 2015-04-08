@@ -15,7 +15,12 @@ Lisa drives to the location with the help of the location data provided by Alice
 The quality of the transmitted video stream is that good that Catherine is able to use the stills do draft some of the ideas they discussed during the video call. She submits them to Lisa for further consideration.
 
 ##### Actors/ Roles
-* tbd
+* private users Alice and Bob
+* business users Lisa, Peter and Catherine
+* Communication Service Provider
+* Identity Provider
+* Broker
+* Trust Certificate Provider
 
 ##### Associated Use Cases:
 * [#67 H2H Conversation with QoS](https://github.com/reTHINK-project/use-cases/issues/67)
