@@ -80,10 +80,19 @@ At night, Alice is invited to a party. Arriving to the party, Alice's friend wri
 The Party is great and Alice is having a great time but, suddenly, her smartphone started furiously vibrating. It is about her 90 year old grand mother, Carol. She lives alone just a few hundred meters far from the Party location. The notification she has received is serious. The assisting living system installed in Carol's home has reported a possible fall of Carol with very low level of blood pressure according to data captured from different sensors including a live video stream that shows a immobilized image of Carol. Alice immediately decides to leave the Party and run to Grand Mother home while she setup an Emergency Conversation with a specialized Human Assistance. Sensed Data collected from Carol's assisting living system is shared in real-time with the Emergency Human Assistance and a Processing Context service that continuously analyses and updates Carol diagnosis. According to the diagnosis the service decides to add a doctor to the Emergency Conversation in order to provide the most appropriate support. In the meanwhile, Alice arrives to Carol's home and assists her with the remote support of the Emergency Doctor. Fortunately, Carol's recovered with no need to have local intervention of the Emergency Service, What a night!
 
 ##### Actors/ Roles
-* tbd
+* Identified End User Consumer (Alice, Carol)
+* End User Conversation Participant (Alice, Carol, Emergency Human Assistance, doctor)
+
 
 ##### Associated Use Cases
-* tbd
+* [#86 H2H Multiparty Conversations](https://github.com/reTHINK-project/use-cases/issues/86)
+* [#70 Information reception from a sensor](https://github.com/reTHINK-project/use-cases/issues/70)
+* [#65 Human Sensorial Context Management](https://github.com/reTHINK-project/use-cases/issues/65)
+* [#43 Hybrid Communication/ Interaction](https://github.com/reTHINK-project/use-cases/issues/43)
+* [#41 M2M Group Communication](https://github.com/reTHINK-project/use-cases/issues/41)
+* [#6 M2M Seamless connected from different but Trustful domains](https://github.com/reTHINK-project/use-cases/issues/6)
+* [#5 M2M Always Connected in Trustful Domains for Multi vendor devices](https://github.com/reTHINK-project/use-cases/issues/5)
+* [#87 M2M Workflow Communication Policies](https://github.com/reTHINK-project/use-cases/issues/87)
 
 
 #### Smart Living User Scenario 2: Smart Health Care - Enriched Activity Communication within an e health Service
