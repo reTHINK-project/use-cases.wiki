@@ -201,7 +201,8 @@ In particular the use case will proceed as following:
 * Hotel staff
 
 ##### Associated Use Cases
-* tbd
+* [#5 M2M Always Connected in Trustful Domains for Multi vendor devices](https://github.com/reTHINK-project/use-cases/issues/5)
+* [#6 M2M Seamless connected from different but Trustful domains](https://github.com/reTHINK-project/use-cases/issues/6)
 
 #### User Scenario 2: SMART WEAR APPLICATION (?)
 
@@ -215,8 +216,8 @@ A web application is able to discover and gather the different data (and brands)
 * third party
 
 ##### Associated Use Cases
-* tbd
-
+* [#5 M2M Always Connected in Trustful Domains for Multi vendor devices](https://github.com/reTHINK-project/use-cases/issues/5)
+* [#6 M2M Seamless connected from different but Trustful domains](https://github.com/reTHINK-project/use-cases/issues/6)
 #### User Scenario 3: APARTMENT RENTAL MONITORING AND CONTROL APPLICATION
 
 A web application for people who rent their apartments is able to provide a temporary and limited control of the lights and appliances to the tenders. The application provides an insight of the power consumption, allows controlling remotely power outlets and provides a temporary Wi-Fi connection. The householder defines the Internet policies (bandwidth, content filter, expiring date, etc.) and is able to see the electricity consumed by the tenant.  When the contract between the tender and householder finish, the tenant is not able to control or have any insight of the apartment. 
@@ -241,7 +242,8 @@ A web application for people who rent their apartments is able to provide a temp
 * Wi-Fi access point
 
 ##### Associated Use Cases
-* tbd
+* [#5 M2M Always Connected in Trustful Domains for Multi vendor devices](https://github.com/reTHINK-project/use-cases/issues/5)
+
 
 ### Smart Health Care
 
