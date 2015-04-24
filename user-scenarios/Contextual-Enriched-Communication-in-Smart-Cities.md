@@ -173,77 +173,62 @@ Suddenly the phone vibrates and she receives a notification from "Participate". 
 ### Smart Econonmy
 
 #### User Scenario 1: HOTEL GUEST WEB APPLICATION
-
-Their dedicated meeting place is the Old Inn Smart Boutique Hotel. It is a small and cosy Apartment Hotel located in old downtown of Bersabon. The nice old building includes also the Cafe Night&Day and is well known among the digital scene. It targets young entrepreneurs that love enjoying city life in combination with a relaxed place for work and meet. 
-Old Inn takes advantage of advanced IoT technologies where each room can be dynamically and automatically configured to fulfill guests preferences including room decoration (e.g. digital paintings and environmental lights), room temperature, mattress stiffness, etc. It also take advantages of being located in a smart city offering tourist recommendations according to real time data provided by smart city of Bersabon services e.g. visit planning, tickets reservation, etc according to queues length and weather forecast. It was one of the first Apartment Hotels accepting the usage of customers power supply contracts in rented apartments.
-
-A web application for hotel is available for their guests, so they can choose amenities in advance and control with their guest-room phone/tablet lights, TV, blinds.
-
-In particular the use case will proceed as following: 
-* Guest will book a room in the Hotel Booking portal. 
-* After book his room, the guest is able to select the amenities available in his room.
-* The user selects the amenities needed during his stay (razor, hair dryer, yoga mat, mineral water) and demands the highest speed Internet access prior the check in hour and expiring 4 hours after his check out time.
-* Prior his arriving, he receives a code to access the hotel Wi-Fi and control his room.
-* The guest arrives before the check in hour, but since he purchased the Wi-Fi access to be used before check-in he is allowed to use Internet.
-* Once he is checked in the room, he is able to use the web application, in his smart phone/tablet, to control the lights, blinds and TV.
-* The guest is already at the bed, but the lights at the entrance are on. He turns off all the lights and programs the TV alarm clock and the blinds to open at 6:00 am.
-* At the check out the guest choose to include in the main bill the additional cost of Wi-Fi, but to pay the complimentary amenities in a second bill. 
-* The guest is waiting for his taxi, but he is allowed to use the hotel Wi-Fi during 4 extra hours. He is not able to see the remote control functionality in the web application. 
+Bob is staying in a hotel; during his check-in the receptionist provides the general notifications and also suggest using the “Guest Web Application” to control his room facilities, in order to enhance his staying experience. Bob is curious to see what this is about. Once at his room, Bob notices a welcome message on the TV screen, notifying that there is available Wi-Fi and other amenities such as: mini-kitchen, coffee-machine, cable TV, dimmed lights, thermostat, electrical blinds, etc. and is encouraged to use the “Guest Web Application” to control some of them. 
+Moreover, after connecting to the Wi-Fi the captive portal redirects to the “Guest Web Application”. Bob starts to discover surrounding devices such as lights, blinds, HVAC (heating, ventilation and air condition), TV, room appliances (coffee machine, mini-bar). Bob is excited and wants to see what he can do. He notices that he can open and close the electronic blinds, change the channels from the TV, regulate the temperature and turn on/off the lights. 
+At night, Bob feels cold, but he is already comfortable at his bed! With his smartphone he sets the thermostat and he also remembers to set the coffee machine for his morning coffee and to program the blinds to be opened at 6:00 am. He is happy because he can do all this things without moving from his bed. After his check out, Bob tries to use the guest web application, but he notices that he is not able to control the room anymore.
 
 ##### Actors/ Roles
-
-* Hotel guest
+* Bob, hotel guest
 * Guest Web application
-* Hotel room sensors & actuators: lights, TV, blinds
-* Amenities administration system
-* Wi-Fi administration system
-* Charging System
-* Hotel staff
+* Hotel room sensors & actuators: lights, TV, blinds, appliances,etc.
 
 ##### Associated Use Cases
 * [#5 M2M Always Connected in Trustful Domains for Multi vendor devices](https://github.com/reTHINK-project/use-cases/issues/5)
-* [#6 M2M Seamless connected from different but Trustful domains](https://github.com/reTHINK-project/use-cases/issues/6)
+* [#22 Trusted sensors](https://github.com/reTHINK-project/use-cases/issues/22)
+* [#66 Registering Devices](https://github.com/reTHINK-project/use-cases/issues/66)
+* [#70 Information reception from a sensor](https://github.com/reTHINK-project/use-cases/issues/70)
+* [#81 User Authentication and Registration](https://github.com/reTHINK-project/use-cases/issues/81)
+
 
 #### User Scenario 2: SMART WEAR APPLICATION (?)
+Alice likes to do sports. She has a lot of “smart wear” such tennis, e-textile shirts, smart watch, heart-rate sensor, etc., that help her to track and monitor her activity.  She would to have all this data in one place so she can have a holistic view of her devices.
+A web application is able to discover and gather the different data (and brands) from the smart wear. The data comes in different formats but the application parses and correlates the information. The data is displayed as a dashboard on the web application, and Alice is able to share this data with her fellows (social network), coach or with social security.
 
-A web application is able to discover and gather the different data (and brands) coming from “smart wear” such as tennis shoes, shirts, clocks, belts, etc. The data comes in different formats but the system parse and correlates the information. The data is available as a dashboard in the website and the user is allowed to share this data with his fellows (social network), coach or with social security.
+##### Actors/ Roles
 
-
-##### Actors
-* User
+* Alice, smart wear owner
 * Web application
-* Smart wear
-* third party
+* Smart wear: tennis, heart-rate sensor, e-textile, smart watch, temperature,etc.
+
+##### Associated Use Cases
+* [#5 M2M Always Connected in Trustful Domains for Multi vendor devices](https://github.com/reTHINK-project/use-cases/issues/5)
+* [#19 On-line social network friends](https://github.com/reTHINK-project/use-cases/issues/19)
+* [#22 Trusted sensors](https://github.com/reTHINK-project/use-cases/issues/22)
+* [#66 Registering Devices](https://github.com/reTHINK-project/use-cases/issues/66)
+* [#70 Information reception from a sensor](https://github.com/reTHINK-project/use-cases/issues/70)
+* [#81 User Authentication and Registration](https://github.com/reTHINK-project/use-cases/issues/81)
+
+#### User Scenario 3: APARTMENT RENTAL MONITORING AND CONTROL APPLICATION
+Bob has an apartment where he has several sensors and “smart-devices”. He can control all his smart devices and gather the sensor data with a “reTHINK web application” that communicates directly with a smart gateway.
+The gateway discovers and connects to any new sensor/actuator and communicates to the application, thus Bob can make use of their devices and visualize the information coming from the sensors: door locks, energy consumption, power outlets, motion detection, fire alarms, windows open/close sensor, etc. Bob is able to create “guest accounts”, with a determined profile, so he can share the control and visualization of some of the devices. 
+Bob will be out of town during 6 months, and he would like to rent his apartment.  Alice is looking for a place to stay during the holidays and decides to rent Bob’s apartment. Once she is in Bob’s apartment, she receives a welcome video message from Bob. Bob tells her that he created a guest account for her, and she can control and visualize all the smart devices and sensors of his apartment. Alice uses the “reTHINK web application” with her mobile and discovers all the smart appliances, sensors and other actuators available at Bob’s apartment. She is able to program the dishwasher, set the coffee-machine, electronic blinds and other appliances, turn off/on the TV, lights and power outlets with her handy.
+Some days later, Alice is on her way to the gym, but she receives an alarm on her mobile. The alarm notifies her that she left the iron and TV turned on and the heating is running too. Alice disables the power outlet where the iron is plugged, turns off the TV and sets the heating to the minimum. At the time of her check out, she is not able to access to the web application any more.
+When Bob is back in town, he resets the appliances, devices, actuators to his profile and Alice preferences are erased.
+
+##### Actors/ Roles
+* Bob, Householder
+* Alice, Guest/tenant
+* reTHINK Web application
+* Apartment sensors: lights, appliances (coffee machine, TV, dishwasher), fire alarms, power outlets, blinds, window & door open/close sensor, etc.
 
 ##### Associated Use Cases
 * [#5 M2M Always Connected in Trustful Domains for Multi vendor devices](https://github.com/reTHINK-project/use-cases/issues/5)
 * [#6 M2M Seamless connected from different but Trustful domains](https://github.com/reTHINK-project/use-cases/issues/6)
-
-#### User Scenario 3: APARTMENT RENTAL MONITORING AND CONTROL APPLICATION
-
-A web application for people who rent their apartments is able to provide a temporary and limited control of the lights and appliances to the tenders. The application provides an insight of the power consumption, allows controlling remotely power outlets and provides a temporary Wi-Fi connection. The householder defines the Internet policies (bandwidth, content filter, expiring date, etc.) and is able to see the electricity consumed by the tenant.  When the contract between the tender and householder finish, the tenant is not able to control or have any insight of the apartment. 
-
-##### Service Subscription
-* The householder subscribes to the rent apartment portal to rent his apartment during the holidays. He has some smart appliances, sensors in the lights and power outlets. 
-* Once he is registered he is able to use the web application, with this he is able to discover all the sensors available at his apartment. He configures his dashboard view, and the view to his guest. For example, some power outlets, as the one used by the refrigerator won’t be allowed to be switch off by any guest.
-* The user configures the policies to use the Wi-Fi Connection. He allows to navigate in any portal but denies P2P communication, since he doesn’t want to be charged with a fine. He decided that Wi-Fi connectivity should expire the last day of his guest at 3:00 pm. He also sets the system to deliver a welcome message to the tenant.
-* Someone coming from another country wants to rent the apartment during 5 days and arrange his stay via the rent apartment portal. He receives a message with an access code to the web application.
-* When the tenant arrives at the apartment, he is able to access to the web application, where grants him access to Internet and see the welcome message of the householder.
-* The tenant is able to see the dashboard of sensors and power consumption at the web application.
-* He wants to download some music in a P2P site, but he is not able to do it.
-* When he is on his way to the subway, he receives an alarm that the iron is turned on and he comes back inmediatly. 
-* At the time of his check out, the application verifies that he didn’t exceed the electricity threshold and disable the Wi-Fi connection.
-
-##### Actors/ Roles
-* Householder
-* Guest/tenant
-* Rent Apartment Web Portal
-* Web application
-* Apartment sensors:  lights, appliances, smoke & fire alarms, power outlets
-* Wi-Fi access point
-
-##### Associated Use Cases
-* [#5 M2M Always Connected in Trustful Domains for Multi vendor devices](https://github.com/reTHINK-project/use-cases/issues/5)
+* [#21 Getting video information](https://github.com/reTHINK-project/use-cases/issues/21)
+* [#22 Trusted sensors](https://github.com/reTHINK-project/use-cases/issues/22)
+* [#66 Registering Devices](https://github.com/reTHINK-project/use-cases/issues/66)
+* [#70 Information reception from a sensor](https://github.com/reTHINK-project/use-cases/issues/70)
+* [#81 User Authentication and Registration](https://github.com/reTHINK-project/use-cases/issues/81)
 
 
 ### Smart Health Care
