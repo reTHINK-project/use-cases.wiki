@@ -190,7 +190,7 @@ At night, Bob feels cold, but he is already comfortable at his bed! With his sma
 * [#81 User Authentication and Registration](https://github.com/reTHINK-project/use-cases/issues/81)
 
 
-#### User Scenario 2: SMART WEAR APPLICATION (?)
+#### User Scenario 2: SMART WEAR APPLICATION
 Alice likes to do sports. She has a lot of “smart wear” such tennis, e-textile shirts, smart watch, heart-rate sensor, etc., that help her to track and monitor her activity.  She would to have all this data in one place so she can have a holistic view of her devices.
 A web application is able to discover and gather the different data (and brands) from the smart wear. The data comes in different formats but the application parses and correlates the information. The data is displayed as a dashboard on the web application, and Alice is able to share this data with her fellows (social network), coach or with social security.
 
